@@ -4,7 +4,7 @@
 
 ## 1. Install
 
-1. Download `NEXUS-Setup-….exe` from **Releases**.
+1. Download [NEXUS-Setup-0.52.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.52.0-beta/NEXUS-Setup-0.52.0.exe) · [SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.52.0-beta/NEXUS-Setup-0.52.0.exe.sha256).
 2. Open it. Windows will show a blue **"Windows protected your PC"** or **"unknown publisher"** warning. That is expected: the installer is not signed yet. Click **More info** and then **Run anyway**. (If Windows has *Smart App Control* turned on, it blocks unsigned apps, NEXUS included.)
 3. Accept the administrator prompt. It is needed because NEXUS installs a service that reads the PC's sensors.
 4. When it finishes, NEXUS opens and stays in the tray, next to the clock.

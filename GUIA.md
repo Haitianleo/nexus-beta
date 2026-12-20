@@ -4,7 +4,7 @@
 
 ## 1. Instalar
 
-1. Descarga `NEXUS-Setup-….exe` desde **Releases**.
+1. Descarga [NEXUS-Setup-0.52.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.52.0-beta/NEXUS-Setup-0.52.0.exe) · [SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.52.0-beta/NEXUS-Setup-0.52.0.exe.sha256).
 2. Ábrelo. Windows mostrará un aviso azul de **«Windows protegió su PC»** o **«editor desconocido»**. Es normal: el instalador todavía no está firmado. Pulsa **Más información** y luego **Ejecutar de todas formas**. (Si Windows tiene activado el *Control inteligente de aplicaciones*, bloquea las aplicaciones sin firmar, también NEXUS.)
 3. Acepta el permiso de administrador. Hace falta porque NEXUS instala un servicio que lee los sensores del equipo.
 4. Al terminar, NEXUS se abre y queda en la bandeja, junto al reloj.

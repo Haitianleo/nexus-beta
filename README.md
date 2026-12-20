@@ -8,9 +8,26 @@
 
 > **This is a beta.** It has been tested on very few PCs and it may fail. Everything it changes can be undone with one button.
 
-**Current version: [0.42.0](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.42.0-beta)** · [Download](#download) · [Installation guide](GUIDE.md)
+**Current version: [0.52.0](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.52.0-beta)** · [Download](#download) · [Installation guide](GUIDE.md)
 
 The app is in **English and Spanish**. It uses your Windows language the first time, and you can switch it at any moment from the menu.
+
+## What's new in 0.52.0
+
+### Set a goal for your library
+Enable Continuous optimization once and choose AUTO AI, MAX FPS, BALANCED or ULTRA QUALITY. The setting covers supported games you already own and games you add later. Individual game preferences take priority. The feature is off by default.
+
+### What happens as you play
+- NEXUS measures performance while you play. After you close the game, it can back up the settings file and prepare a change for the next session.
+- When the data shows a clear bottleneck, NEXUS can test two or three compatible settings together. If the group fails to improve performance, it tries to undo the changes and test them individually.
+- The library mode skips games with detected anti-cheat. It respects locked settings. Use Restore everything in a game's panel to undo managed changes and exclude that game.
+
+### Finding settings
+- NEXUS can read more game presets, nested configuration files, JSON with comments and simple YAML settings. New results distinguish files and sections that use the same setting name.
+- Files that a game creates on first launch can be detected after that launch. A setting listed in a file may still be ignored by the game.
+
+### Beta status
+The new tuning logic was tested with simulated sessions and copies of game settings. FPS improvements have yet to be validated in real gameplay across different PCs.
 
 ## What's new in 0.42
 
@@ -110,7 +127,7 @@ NEXUS isn't code-signed: Windows may show SmartScreen (“More info” → “Ru
 
 1. **Press AUTO AI on a game.** NEXUS reads the game's settings files and applies what it can change safely: the game's own settings, the graphics driver and Windows' graphics options for that game. It saves how everything was first.
 2. **Play normally, then close the game.** While you play, NEXUS records FPS with [PresentMon](https://github.com/GameTechDev/PresentMon) (Intel's open-source frame counter), plus GPU load, VRAM and temperatures.
-3. **NEXUS compares and decides.** After the session it compares FPS before and after. A change that didn't help is removed. If your FPS still don't reach the target, it leaves **one** new option on trial for your next session. When a change measurably raised your FPS, a Windows notification tells you.
+3. **NEXUS compares and decides.** It compares performance before and after a change. Continuous optimization can test up to three compatible settings together for your next session.
 4. **Undo at any time.** **Restore everything** puts every setting back the way it was.
 
 It never promises FPS: it tells you what it measured, also when a change did nothing. What it cannot measure is shown as "—".
@@ -216,7 +233,7 @@ A common question is whether an anti-cheat will pick NEXUS up.
 
 NEXUS checks this page for a newer version every time you open it and every 30 minutes while it's open (0.40.0 and older check once a day). If there is one, it shows the notes and offers **Update now**, **Later** (asks again the next day) or **Skip this version**. *Update now* downloads the installer only from this page's releases and checks its SHA-256 against the published `.sha256` file; if it doesn't match, nothing is installed. Windows asks for administrator permission, NEXUS closes, updates and reopens by itself. You can turn the check off in **Connection & security**.
 
-**Only 0.39 and later update by themselves.** With an older version, download and install 0.42.0 by hand once (0.35.1 and older don't even check for new versions). If you also want an email from GitHub with each new version, click **Watch → Custom → Releases** at the top of this page.
+**Only 0.39 and later update by themselves.** With an older version, download and install 0.52.0 by hand once (0.35.1 and older don't even check for new versions). If you also want an email from GitHub with each new version, click **Watch → Custom → Releases** at the top of this page.
 
 ## Privacy
 
@@ -247,9 +264,11 @@ What else uses the internet:
 
 ## Download
 
-Go to **[Releases](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.42.0-beta)** and download `NEXUS-Setup-0.42.0.exe` (0.42.0, 39.9 MB).
+Go to **[Beta 0.52.0](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.52.0-beta)** and download `NEXUS-Setup-0.52.0.exe` (47.5 MB).
 
-**Antivirus check:** [VirusTotal scan of NEXUS-Setup-0.42.0.exe](https://www.virustotal.com/gui/file/0757b9643ad5159b835d96fce97786093be1a9ea441006a2ef9075d002966f2c): no antivirus engine flags it (**0/70**). The installer isn't signed yet, so Windows may still show its "unknown publisher" warning.<br>SHA256: `0757b9643ad5159b835d96fce97786093be1a9ea441006a2ef9075d002966f2c`
+The installer is unsigned. Windows may show an “unknown publisher” warning.
+
+[SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.52.0-beta/NEXUS-Setup-0.52.0.exe.sha256) · `f3943e7c9a463581996c4a34205265cb913e19c7dcff59257673e5b5798ed402`
 
 Already have NEXUS? 0.39 offers the update by itself. With an older version, install the new one over it: your settings are kept.
 
@@ -303,7 +322,7 @@ The **Give feedback** button inside NEXUS opens that same form with your stars a
 
 ### AMD or Intel card? Send me the diagnostics
 
-1. Install 0.42.0 and use it as usual: look at the Dashboard (does it show your card's temperature and fan?) and try AUTO AI on a game.
+1. Install 0.52.0 and use it as usual: look at the Dashboard (does it show your card's temperature and fan?) and try AUTO AI on a game.
 2. In NEXUS go to **Connection & security → Help → Export diagnostics**. It saves a `.zip` with where NEXUS looked for your games' settings, basic PC details (Windows, processor, graphics card, memory) and how it got on with your card's driver. It has no user name, no PC name and no full paths, and NEXUS never sends it.
 3. Attach the `.zip` to a new entry in **[Issues](../../issues)** and say which card you have. **GitHub Issues are public: attaching the `.zip` there publishes it.** The file names your games, so have a look inside first. No GitHub account? Tell me your card and what you saw in the [feedback form](https://forms.gle/orRMRurHcRCdbiBRA).
 
@@ -345,9 +364,26 @@ NEXUS is proprietary software. This beta is offered for testing only: see **[LIC
 
 > **Esto es una beta.** Está probada en muy pocos equipos y puede fallar. Todo lo que cambia se puede deshacer con un botón.
 
-**Versión actual: [0.42.0](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.42.0-beta)** · [Descargar](#descargar) · [Guía de instalación](GUIA.md)
+**Versión actual: [0.52.0](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.52.0-beta)** · [Descargar](#descargar) · [Guía de instalación](GUIA.md)
 
 La aplicación está en **español e inglés**. La primera vez usa el idioma de tu Windows, y puedes cambiarlo cuando quieras desde el menú. Las capturas de esta página están en inglés.
+
+## Novedades de la 0.52.0
+
+### Elige un objetivo para tu biblioteca
+Activa Optimización continua una vez y elige AUTO AI, MAX FPS, BALANCED o ULTRA QUALITY. Se aplica a los juegos compatibles actuales y futuros. Las preferencias individuales tienen prioridad. La función viene desactivada por defecto.
+
+### Qué ocurre mientras juegas
+- NEXUS mide el rendimiento durante la partida. Cuando cierras el juego, puede guardar una copia del archivo de ajustes y preparar un cambio para la siguiente sesión.
+- Si las mediciones señalan una limitación clara, NEXUS puede probar dos o tres ajustes compatibles juntos. Si el grupo no mejora el rendimiento, intenta deshacer los cambios y probarlos por separado.
+- El modo de biblioteca excluye juegos con antitrampas detectados y respeta los ajustes bloqueados. Usa Restaurar todo en la ficha de un juego para deshacer los cambios gestionados y excluir ese título.
+
+### Detección de ajustes
+- NEXUS reconoce más perfiles de calidad, configuraciones anidadas, JSON con comentarios y archivos YAML sencillos. Los resultados nuevos distinguen archivos y secciones que usan el mismo nombre de ajuste.
+- Si el juego crea su archivo al abrirlo por primera vez, NEXUS puede detectarlo después de ese inicio. El juego puede ignorar una opción aunque aparezca en el archivo.
+
+### Estado de la Beta
+Probamos la nueva optimización con sesiones simuladas y copias de configuraciones. Falta validar las mejoras de FPS en partidas reales en distintos equipos.
 
 ## Novedades de la 0.42
 
@@ -447,7 +483,7 @@ NEXUS no está firmado: Windows puede mostrar SmartScreen («Más información»
 
 1. **Pulsa AUTO AI en un juego.** NEXUS lee los archivos de ajustes del juego y aplica lo que puede cambiar con seguridad: los ajustes del propio juego, el controlador de la gráfica y las opciones gráficas de Windows para ese juego. Antes guarda cómo estaba todo.
 2. **Juega normal y cierra el juego.** Mientras juegas, NEXUS graba los FPS con [PresentMon](https://github.com/GameTechDev/PresentMon) (el contador de fotogramas de código abierto de Intel), además del uso de la gráfica, la VRAM y las temperaturas.
-3. **NEXUS compara y decide.** Después de la partida compara los FPS de antes y de después. Un cambio que no ayudó se quita. Si tus FPS siguen sin llegar al objetivo, deja **una** opción nueva en prueba para tu próxima partida. Cuando un cambio sube de verdad tus FPS (medido), te avisa con una notificación de Windows.
+3. **NEXUS compara y decide.** Compara el rendimiento antes y después de un cambio. La optimización continua puede preparar una prueba de hasta tres ajustes compatibles para tu próxima partida.
 4. **Deshaz cuando quieras.** **Restaurar todo** devuelve cada ajuste a como estaba.
 
 Nunca promete FPS: te dice lo que midió, también cuando un cambio no sirvió. Lo que no puede medir lo muestra como «—».
@@ -553,7 +589,7 @@ Una pregunta habitual es si el antitrampas de un juego detectará NEXUS.
 
 NEXUS mira en esta página si hay una versión más nueva cada vez que lo abres y cada 30 minutos mientras está abierto (la 0.40.0 y las anteriores miran una vez al día). Si la hay, enseña sus notas y ofrece **Actualizar ahora**, **Más tarde** (vuelve a avisar al día siguiente) o **Saltar esta versión**. *Actualizar ahora* descarga el instalador solo de las publicaciones de esta página y comprueba su SHA-256 con el archivo `.sha256` publicado; si no coincide, no se instala nada. Windows pide permiso de administrador, NEXUS se cierra, se actualiza y se vuelve a abrir sola. Se puede apagar en **Conexión y seguridad**.
 
-**Solo la 0.39 y las posteriores se actualizan solas.** Con una versión anterior, descarga e instala la 0.42.0 a mano una vez (la 0.35.1 y las anteriores ni siquiera buscan versiones nuevas). Si además quieres un correo de GitHub con cada versión nueva, pulsa **Watch → Custom → Releases** arriba en esta página.
+**Solo la 0.39 y las posteriores se actualizan solas.** Con una versión anterior, descarga e instala la 0.52.0 a mano una vez (la 0.35.1 y las anteriores ni siquiera buscan versiones nuevas). Si además quieres un correo de GitHub con cada versión nueva, pulsa **Watch → Custom → Releases** arriba en esta página.
 
 ## Privacidad
 
@@ -584,9 +620,11 @@ Qué más usa internet:
 
 ## Descargar
 
-Ve a **[Releases](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.42.0-beta)** y descarga `NEXUS-Setup-0.42.0.exe` (0.42.0, 39,9 MB).
+Ve a **[Beta 0.52.0](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.52.0-beta)** y descarga `NEXUS-Setup-0.52.0.exe` (47,5 MB).
 
-**Análisis antivirus:** [análisis de VirusTotal de NEXUS-Setup-0.42.0.exe](https://www.virustotal.com/gui/file/0757b9643ad5159b835d96fce97786093be1a9ea441006a2ef9075d002966f2c): ningún antivirus lo marca (**0/70**). El instalador todavía no está firmado, así que Windows puede mostrar igualmente su aviso de «editor desconocido».<br>SHA256: `0757b9643ad5159b835d96fce97786093be1a9ea441006a2ef9075d002966f2c`
+El instalador está sin firmar. Windows puede mostrar un aviso de «editor desconocido».
+
+[SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.52.0-beta/NEXUS-Setup-0.52.0.exe.sha256) · `f3943e7c9a463581996c4a34205265cb913e19c7dcff59257673e5b5798ed402`
 
 ¿Ya tienes NEXUS? La 0.39 te ofrece la actualización ella sola. Con una versión anterior, instala la nueva encima: tus ajustes se conservan.
 
@@ -640,7 +678,7 @@ El botón **Dar mi opinión** dentro de NEXUS abre ese mismo formulario con tus 
 
 ### ¿Gráfica AMD o Intel? Mándame el diagnóstico
 
-1. Instala la 0.42.0 y úsala como siempre: mira el Panel (¿sale la temperatura y el ventilador de tu tarjeta?) y prueba AUTO AI en un juego.
+1. Instala la 0.52.0 y úsala como siempre: mira el Panel (¿sale la temperatura y el ventilador de tu tarjeta?) y prueba AUTO AI en un juego.
 2. En NEXUS ve a **Conexión y seguridad → Ayuda → Exportar diagnóstico**. Guarda un `.zip` con dónde buscó NEXUS los ajustes de tus juegos, los datos básicos del PC (Windows, procesador, tarjeta gráfica, memoria) y cómo le fue con el controlador de tu tarjeta. No lleva tu nombre de usuario, ni el del PC, ni rutas completas, y NEXUS nunca lo envía.
 3. Adjunta el `.zip` a un aviso nuevo en **[Issues](../../issues)** y di qué tarjeta tienes. **Los Issues de GitHub son públicos: al adjuntar ahí el `.zip` lo estás publicando.** El archivo nombra tus juegos, así que míralo antes. ¿Sin cuenta de GitHub? Cuéntame tu tarjeta y lo que viste en el [formulario de opinión](https://forms.gle/orRMRurHcRCdbiBRA).
 
