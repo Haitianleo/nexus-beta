@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS messages(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  actor TEXT NOT NULL, alias TEXT NOT NULL, body TEXT NOT NULL,
+  nonce TEXT NOT NULL, created INTEGER NOT NULL, UNIQUE(actor,nonce));
+CREATE INDEX IF NOT EXISTS sent ON messages(actor,created);
+CREATE INDEX IF NOT EXISTS expiry ON messages(created);
+CREATE TABLE IF NOT EXISTS reports(
+  message INTEGER NOT NULL REFERENCES messages(id) ON DELETE CASCADE,
+  reporter TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(message,reporter));
+CREATE TABLE IF NOT EXISTS banned(actor TEXT PRIMARY KEY, until_ts INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS votes(voter TEXT PRIMARY KEY, answer TEXT CHECK(answer in ('yes','no')),created INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS rate(bucket TEXT PRIMARY KEY, n INTEGER NOT NULL,expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS rate_expiry ON rate(expires);
+CREATE INDEX IF NOT EXISTS vote_expiry ON votes(created);

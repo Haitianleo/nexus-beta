@@ -1,15 +1,19 @@
-# NEXUS 0.59.0 beta for Windows
+# NEXUS 0.60.0 beta for Windows
 
-**English** · [Español](GUIA.md) · [Release notes](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.59.0-beta)
+**English** · [Español](GUIA.md) · [Release notes](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta)
 
 ## 1. Install or update
 
-If an update is available, select **Update now**. In 0.59.0, you can also choose **When the game closes** while playing. Your profiles and backups are kept. If you installed the 0.59.0 preview, you already have this build.
+If an update is available, select **Update now**. In 0.60.0, you can also choose **When the game closes** while playing. Your profiles and backups are kept.
 
-1. For a manual installation, download [NEXUS-Setup-0.59.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe) (47.6 MB) and the [SHA-256 checksum](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe.sha256) from the same release.
-2. The installer is unsigned. Windows may show an unknown publisher warning. To check the download, open PowerShell in your download folder and run `Get-FileHash .\NEXUS-Setup-0.59.0.exe -Algorithm SHA256`. If the result differs from the checksum, stop.
+1. For a manual installation, download [NEXUS-Setup-0.60.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe) (47.6 MB) and the [SHA-256 checksum](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe.sha256) from the same release.
+2. The installer is unsigned. Windows may show an unknown publisher warning. To check the download, open PowerShell in your download folder and run `Get-FileHash .\NEXUS-Setup-0.60.0.exe -Algorithm SHA256`. If the result differs from the checksum, stop.
 3. Run the installer. Windows requests administrator approval to install or update the local sensor service.
 4. On a new installation, sharing installation and usage statistics is optional and off by default. You can change it under **Settings → Privacy**. Updates keep your previous choice.
+
+After updating, open **What’s new**. If you are playing, the prompt waits. Reopen it from the sidebar. In **Community**, find the shared chat, game profiles and transparency information.
+
+Community chat and the release poll are optional and independent of usage statistics. Other participants can see chat messages for up to seven days. The poll uses a separate random identifier. Votes expire after 90 days. Choose **Not now** to dismiss the poll without sending a vote. Avoid posting personal information or diagnostic archives. [Privacy details](source/0.60.0/PRIVACY.md).
 
 ## 2. Language
 
@@ -69,7 +73,7 @@ If NEXUS learns that a game uses anti-cheat after it had already changed somethi
 
 With any card NEXUS can change supported game settings and Windows' graphics options for that game, and it measures your FPS the same way.
 
-**Have an AMD or Intel card?** That support is new and I have no such card to test with. Help me by sending the diagnostics: **Settings → Help → Export diagnostics** saves a `.zip` (no user name, no PC name, no full paths; NEXUS never sends it). Attach it to an entry in [Issues](https://github.com/Haitianleo/nexus-beta/issues) and say which card you have. **GitHub Issues are public: attaching the `.zip` there publishes it.** The file names your games, so have a look inside first.
+**AMD or Intel?** If a reading is missing, report the graphics card model, game and symptom. Keep your diagnostic archive private.
 
 ## 8. What to expect
 
@@ -87,4 +91,4 @@ Open **Windows Settings → Apps → Installed apps → NEXUS → Uninstall**. L
 | AUTO AI says it cannot change anything | That game stores its settings in a way NEXUS cannot write. It tells you what to change in the game's own menu. |
 | The notification does not arrive | Check whether Windows has "Do not disturb" on (the bell next to the clock), and that this kind of notification is on in **Settings → Windows notifications**. |
 | The game runs worse | **Restore settings** and tell me in the [feedback form](https://forms.gle/orRMRurHcRCdbiBRA) (no account needed) or in Issues. |
-| Something looks wrong with an AMD or Intel card | **Restore settings** undoes what NEXUS changed. Then send me **Export diagnostics** (section 7). |
+| Something looks wrong with an AMD or Intel card | Use **Restore settings**. Describe the problem without attaching diagnostic files. |

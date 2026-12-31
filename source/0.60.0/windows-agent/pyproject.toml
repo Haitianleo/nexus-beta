@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = "LicenseRef-NEXUS-Review"
+name = "nexus-agent"
+version = "0.60.0"
+description = "NEXUS AI Ecosystem - agente local para Windows 11"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "psutil>=6",
+    "nvidia-ml-py>=12.560",
+    "cryptography>=42",
+    "segno>=1.6",
+    "hidapi>=0.14",
+    "pywin32>=306; sys_platform == 'win32'",
+    "pythonnet>=3.0; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "httpx>=0.27",
+    "pillow>=10",          # la prueba de las imágenes del instalador
+]
+
+build = [
+    "pyinstaller>=6",
+    "pywebview>=5",
+    "pillow>=10",          # imágenes del instalador (packaging/make_installer_art.py)
+]
+
+[project.scripts]
+nexus-agent = "nexus_agent.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["nexus_agent*", "nexus_service*", "nexus_desktop*"]
+
+[tool.setuptools.package-data]
+nexus_desktop = ["ui/*", "nexus.ico", "menu_ocr.ps1"]
+nexus_agent = ["i18n/locales/*.json", "modules/game_config/*.json", "modules/game_config/*.json.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

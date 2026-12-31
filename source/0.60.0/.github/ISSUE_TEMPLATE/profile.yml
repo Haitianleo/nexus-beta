@@ -1,0 +1,30 @@
+name: Game profile / Perfil de juego
+description: Share a repeatable comparison of one graphics setting. Sin archivos personales.
+title: "[Profile] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report. Never attach personal logs, raw game files, emails, account IDs or full paths. / Informe público. Evita datos personales y archivos del juego."
+  - type: input
+    id: game
+    attributes:
+      label: Game, version and public Steam app ID / Juego, versión e ID de la tienda
+    validations:
+      required: true
+  - type: input
+    id: machine
+    attributes:
+      label: CPU, GPU, resolution and graphics preset / Resolución y perfil
+  - type: textarea
+    id: settings
+    attributes:
+      label: Single graphics change and repeated scene / Un ajuste y una escena repetida
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Before and after / Antes y después
+      description: Average FPS, 1% low, frames over 50 ms per minute, perceived visual change and number of runs.
+    validations:
+      required: true

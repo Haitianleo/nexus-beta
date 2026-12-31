@@ -1,0 +1,109 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>NEXUS Portable · 0.60.0</title>
+<style>
+*{box-sizing:border-box}body{background:#071320;color:#eff7ff;font:16px/1.5 system-ui;margin:auto;padding:30px 5%;max-width:1220px}
+header,section{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #22364a;padding:8px 0 21px;margin-bottom:30px}
+b,small{color:#33e2ee;letter-spacing:1.3px;font-weight:700}h1,h2,p{margin:8px 0 12px}
+h1{font-size:clamp(25px,3.4vw,42px);letter-spacing:-1.4px}h2{font-size:21px}
+p,summary,label{color:#b4c7da;font-size:14px}main{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:25px}
+article{border-radius:16px;border:1px solid #233c50;padding:24px;background:#0c1d2e;min-width:0}
+article:first-child{background:linear-gradient(152deg,#103346,#0c1d2e 60%)}
+table{width:100%;font-size:14px;text-align:left;border-collapse:collapse;margin-top:12px}th,td{padding:11px 6px;border-bottom:1px solid #263a50;overflow-wrap:anywhere}
+th{font-size:12px;color:#a9bace}label{display:block;margin:16px 0 6px}
+input,select,button{color:inherit;font:inherit;background:#091727;border:1px solid #345069;border-radius:8px;padding:10px 12px;max-width:100%}
+input,select{width:100%}button{cursor:pointer;font-size:14px}::file-selector-button{cursor:pointer;border:none;background:#24dfed;color:#052334;padding:8px;border-radius:5px;font-weight:bold}
+.note{color:#78f1f7;font-size:14px;margin:20px 0 3px}footer{color:#98afc2;font-size:12px;margin-top:24px}
+@media(max-width:830px){main{display:block}article{margin:14px auto}}
+</style></head><body>
+<header><b>⬡ &nbsp; NEXUS &nbsp; / &nbsp; PORTABLE</b><section><small>0.60.0</small><button id="lang">English</button></section></header>
+<small id="flag"></small><h1 id="title"></h1><p id="intro"></p>
+<main><article><small id="count"></small><h2 id="profiles"></h2>
+<label id="pick" for="game"></label><select id="game"></select><div id="details"></div><p class="note" id="idea"></p><p id="why"></p>
+<label for="config" id="clabel"></label><input type="file" id="config" accept=".ini,.cfg,.json,.toml">
+<div id="found"></div></article>
+<article><small>FPS &nbsp; / &nbsp; 1% LOW</small><h2 id="ab"></h2><p id="method"></p>
+<label for="a" id="before"></label><input type="file" id="a" accept=".csv">
+<label for="b" id="after"></label><input type="file" id="b" accept=".csv">
+<div id="results" aria-live="polite"></div><p class="note" id="verdict"></p>
+<p id="math"></p><button id="clear"></button></article></main>
+<footer>NEXUS 0.60.0 · Visor local · github.com/Haitianleo/nexus-beta</footer>
+<script>
+"use strict";
+const data=/*GAMES*/{};
+const el=id=>document.getElementById(id);
+let en=false,record={},graphics=[];
+const t=(a,b)=>en?b:a;
+const set=(id,v)=>el(id).textContent=v;
+function table(id,rows){
+ const table=document.createElement('table');
+ rows.forEach((row,i)=>{const tr=document.createElement('tr');for(const v of row){let td=document.createElement(i?'td':'th');td.textContent=v;tr.append(td)}table.append(tr)});
+ el(id).replaceChildren(table);
+}
+for(const [id,g] of Object.entries(data).sort((a,b)=>a[1].name.localeCompare(b[1].name)))el('game').add(new Option(g.name,id));
+function showGame(){
+ const rows=Object.values(data[el('game').value]?.categories||{}).sort((a,b)=>b.cost-a.cost||((a.visual||4)-(b.visual||4)));
+ const grade=[t('Sin datos','Unknown'),t('Bajo','Low'),t('Medio','Medium'),t('Alto','High')];
+ table('details',[[t('Ajuste','Setting'),t('Coste','Cost'),t('Impacto visual','Visual impact')],...rows.map(r=>[r.menu,grade[r.cost],grade[r.visual||0]])]);
+ const best=rows.find(r=>r.visual&&r.visual<=2);
+ set('idea',best?t('Si te limita la GPU, empieza por probar un nivel menos en ','If GPU-bound, try lowering this one step first · ')+best.menu:'');
+}
+function summarize(text){
+ const lines=text.trim().split(/\r?\n/);
+ const sep=lines[0].includes(';')?';':',';
+ const column=lines.shift().split(sep).map(x=>x.replaceAll('"','').trim().toLowerCase()).findIndex(x=>['msbetweenpresents','frametime','frametime (ms)','frametime_ms'].includes(x));
+ if(column<0)throw Error();
+ const ms=lines.map(l=>Number((l.split(sep)[column]||'').replaceAll('"','').replace(',','.'))).filter(n=>n>0&&Number.isFinite(n)).sort((a,b)=>b-a);
+ if(ms.length<100||ms.length!==lines.length)throw Error();
+ const sum=arr=>arr.reduce((a,b)=>a+b,0);
+ const low=ms.slice(0,Math.ceil(ms.length*.01));
+ return [1000*ms.length/sum(ms),1000*low.length/sum(low),ms.filter(n=>n>50).length*60000/sum(ms)];
+}
+function report(){
+ const rows=[['',t('Antes','Before'),t('Después','After')]];
+ for(const [i,k] of ['FPS','1% low','>50 ms/min'].entries())rows.push([k,...['a','b'].map(f=>record[f]?.[i]?.toFixed(1)||'—')]);
+ table('results',rows);
+ const {a,b}=record;
+ let msg='';
+ if(a===false||b===false)msg=t('CSV no válido. Usa al menos 100 filas válidas y una columna FrameTime o MsBetweenPresents en milisegundos.','Invalid CSV. Use at least 100 valid rows with a FrameTime or MsBetweenPresents column in milliseconds.');
+ else if(a&&b){
+   const better=b[0]>=a[0]&&b[1]>=a[1]&&b[2]<=a[2]&&(b[0]>a[0]||b[1]>a[1]||b[2]<a[2]);
+   msg=better?t('Mejora en estas muestras. Repite la prueba para confirmarlo.','These samples improved. Repeat the test to confirm.'):t('Sin mejora clara en los tres indicadores. Revisa el recorrido.','No clear improvement across these metrics. Check both runs.');
+ }
+ set('verdict',msg);
+}
+async function load(input){
+ const f=input.files[0];if(!f)return;
+ try{
+  if(f.size>(input.id==='config'?1048576:16000000))throw Error();
+  const text=await f.text();if(f!==input.files[0])return;
+  if(input.id==='config'){
+    const rows=[...text.matchAll(/(?:^|[,{])\s*["']?([a-z0-9_.-]*(?:shadow|reflection|texture|foliage|viewdistance|effects|antialiasing|lighting|postprocess)[a-z0-9_.-]*)["']?\s*[:=]\s*["']?(low|medium|high|ultra|true|false|off|on|\d{1,4}(?:\.\d+)?)(?=["'\s,\]}]|$)/gim)];
+    graphics=rows.slice(0,40).map(r=>[r[1].slice(0,70),r[2]]);
+    if(!graphics.length)throw Error();
+  }else record[input.id]=summarize(text);
+ }catch{if(input.id==='config')graphics=null;else record[input.id]=false}
+ draw();
+}
+function draw(){
+ document.documentElement.lang=en?'en':'es';
+ set('lang',en?'Español':'English');set('flag',t('SIN INSTALACIÓN   /   SOLO LECTURA','NO INSTALL   /   READ ONLY'));
+ set('title',t('¿Qué ajustes merece la pena bajar?','Which settings are worth lowering?'));
+ set('intro',t('Todo se procesa en esta pestaña. Esta herramienta no cambia archivos, no envía datos y no requiere administrador.','Everything runs in this tab. No file changes, uploads or administrator access.'));
+ set('count',Object.keys(data).length+t(' JUEGOS',' GAMES'));set('profiles',t('Guía de ajustes','Settings guide'));set('pick',t('Elige un juego','Choose a game'));
+ set('why',t('Las estimaciones vienen de guías. Pruébalas en una escena que puedas repetir.','Estimates come from guides. Test in a scene you can repeat.'));
+ set('clabel',t('Leer claves gráficas comunes de un archivo de ajustes · opcional, hasta 1 MB','Read common graphics keys in a settings file · optional, up to 1 MB'));
+ if(graphics?.length)table('found',[[t('Clave','Key'),t('Valor','Value')],...graphics]);else set('found',graphics?'':t('Sin claves compatibles o archivo demasiado grande.','No supported keys or file too large.'));
+ set('ab',t('Compara dos partidas','Compare two runs'));
+ set('method',t('Carga dos CSV con una fila por fotograma y la columna FrameTime o MsBetweenPresents en ms. Usa la misma escena y cambia una sola opción. Hasta 16 MB por archivo.','Load two CSVs with one frame per row and FrameTime or MsBetweenPresents in ms. Run the same scene and change one setting. Up to 16 MB per file.'));
+ set('before',t('Antes · CSV','Before · CSV'));set('after',t('Después · CSV','After · CSV'));
+ set('math',t('El 1 % bajo usa el tiempo medio del 1 % de fotogramas más lentos. La última fila cuenta los fotogramas de más de 50 ms por minuto.','1% low uses the average time of the slowest 1% of frames. The last row counts frames over 50 ms per minute.'));
+ set('clear',t('Borrar datos de esta vista','Clear this view'));showGame();report();
+}
+el('game').onchange=showGame;el('lang').onclick=()=>{en=!en;draw()};
+for(const id of ['a','b','config'])el(id).onchange=e=>load(e.target);
+el('clear').onclick=()=>{for(const id of ['a','b','config'])el(id).value='';graphics=[];record={};draw()};
+draw();
+</script></body></html>

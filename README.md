@@ -1,22 +1,23 @@
-# NEXUS AI Ecosystem — 0.59.0 beta
+# NEXUS AI Ecosystem — 0.60.0 beta
 
 **English** · [Español ↓](#español) · Windows 11 x64
 
 NEXUS is a free Windows app that helps you tune graphics for each game. See how a change affects average FPS, the slowest frames and stuttering on your PC.
 
-**[Download NEXUS 0.59.0 for Windows](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe)** · [Release notes](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.59.0-beta) · [Installation guide](GUIDE.md) · [SHA-256](#download)
+**[Download NEXUS 0.60.0 for Windows](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe)** · [Release notes](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta) · [Installation guide](GUIDE.md) · [SHA-256](#download)
 
-The installer is unsigned. If you already installed the 0.59.0 preview, you have the same build.
+The installer is unsigned.
 
 ![NEXUS 0.59.0 Home showing FPS, 1% lows and PC usage during a recorded Phantom Blade Zero session](images/home-059.png)
 
-## What's new in 0.59.0
+## What's new in 0.60.0
 
-- **Choose when changes happen.** In **Games**, select **Configure** next to **Play**. Each game can use recommendations, adjustments on exit or verified live changes.
-- **Compare smoothness.** The game page shows average FPS, 1% lows and how many frames took longer than 50 ms per minute. If comparable frame timings are missing, the result stays pending.
-- **Keep control of image quality.** Automatic tuning follows your profile. When performance leaves enough room over time, NEXUS can gradually restore detail.
+- **[Inspect the Windows client](source/0.60.0) and the community service.** See how NEXUS reads settings, handles changes and connects to other services. The [inspection terms](source/0.60.0/LICENSE) cover the original NEXUS code.
+- **Community → Profiles** shows 185 game guides. Compare the estimated performance cost and visual impact before changing a setting. These estimates are separate from measurements on your PC.
+- **Community → General chat** lets you compare settings with other players. Choose a nickname to join. You can delete your messages, block or report.
+- **What’s new** includes an optional poll. Reopen it from the sidebar. **Community → Transparency** explains the [permissions and data used](source/0.60.0/PRIVACY.md).
 
-Live support depends on the game, hardware and setting. Some changes take effect only on the next launch. Live shadow and texture adjustments have yet to be validated in commercial games.
+[Download the offline viewer](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Portable-0.60.0.html) to review settings and compare frame-time files without installing the Windows app. Open the downloaded HTML in your browser.
 
 ## How it works
 
@@ -43,7 +44,7 @@ The screenshots above use the public interface with an example library and recor
 
 NEXUS has been tested on an NVIDIA GeForce RTX 3080. Intel and AMD coverage is more limited. This build does not include AMD driver tuning. Game settings and Windows graphics options depend on the title and your system.
 
-**Have an AMD or Intel card? I need your help.** I don't have one to test with. In NEXUS go to **Settings → Help → Export diagnostics** and send me the `.zip`: how to do it is in [Tell me how it went](#tell-me-how-it-went).
+**AMD or Intel?** If a reading is missing, report the graphics card model, game and symptom. Keep your diagnostic archive private.
 
 <details>
 <summary>Settings guide, locked options and game files</summary>
@@ -121,13 +122,15 @@ A common question is whether an anti-cheat will pick NEXUS up.
 
 With update checks enabled, NEXUS checks GitHub when you open the window and every 30 minutes while it stays open. Choose **Update now** to download the installer and check its SHA-256. Windows asks for administrator approval. NEXUS then closes, updates and reopens. Profiles and backups are kept.
 
-In 0.59.0, if a game is open when a future update arrives, you can also choose **When the game closes**. To manage update checks, open **Settings → Privacy**.
+In 0.60.0, if a game is open when a future update arrives, you can also choose **When the game closes**. To manage update checks, open **Settings → Privacy**.
 
 ## Privacy
 
+Community chat and the release poll are optional and independent of usage statistics. Other participants can see chat messages for up to seven days. The poll uses a separate random identifier. Votes expire after 90 days. Choose **Not now** to dismiss the poll without sending a vote. Avoid posting personal information or diagnostic archives. [Privacy details](source/0.60.0/PRIVACY.md).
+
 Installation and usage statistics are optional. The checkbox in the new installation wizard starts unchecked. Updates keep your existing choice. You can change it under **Settings → Privacy → Count usage anonymously**.
 
-With your permission, NEXUS sends an installation confirmation and reports activity every five minutes while the app is running. The service uses a random installation ID, version and edition. It counts update checks, support and star clicks, and optional survey responses. Turning statistics off removes the local ID and stops future reports.
+With your permission, NEXUS sends an installation confirmation and reports activity every five minutes while the app is running. The service uses a random installation ID, version and edition. It counts update checks, star clicks and optional version feedback. Turning statistics off removes the local ID and stops future reports.
 
 Game performance data and hardware readings stay on your PC. NEXUS contacts GitHub for updates and compatibility information and may fetch cover art. Exporting diagnostics creates a local file. Review it before sharing, especially in a public issue.
 
@@ -137,11 +140,11 @@ Windows 11 (64-bit) with an NVIDIA, AMD or Intel GPU. Driver options and sensor 
 
 ## Download
 
-**[NEXUS-Setup-0.59.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe)** · 47.6 MB · [Beta 0.59.0 release](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.59.0-beta) · [SHA-256 file](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe.sha256)
+**[NEXUS-Setup-0.60.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe)** · 47.6 MB · [Beta 0.60.0 release](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta) · [SHA-256 file](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe.sha256)
 
 The installer is unsigned. Windows may display an unknown publisher warning. Compare the file with this SHA-256 before running it.
 
-`93ebc44dc0cf914aa01be518370fc04ee2d89196de7c3bea0a34b406dab43174`
+`ebd6e151b35f84751df374447fe254c5ce4d1ad20669911c5599a8da257bf043`
 
 [Installation, updating and restoring settings](GUIDE.md)
 
@@ -196,12 +199,6 @@ The **Give feedback** button inside NEXUS opens that same form with your stars a
 3. A screenshot of **Smoothness and automation** with your results, if available.
 4. What you expected and what happened.
 
-### AMD or Intel card? Send me the diagnostics
-
-1. Open **My PC** in 0.59.0 and check which readings are available for your graphics card.
-2. In NEXUS go to **Settings → Help → Export diagnostics**. It saves a `.zip` with where NEXUS looked for your games' settings, basic PC details (Windows, processor, graphics card, memory) and how it got on with your card's driver. It has no user name, no PC name and no full paths, and NEXUS never sends it.
-3. Attach the `.zip` to a new entry in **[Issues](https://github.com/Haitianleo/nexus-beta/issues)** and say which card you have. **GitHub Issues are public: attaching the `.zip` there publishes it.** The file names your games, so have a look inside first. No GitHub account? Tell me your card and what you saw in the [feedback form](https://forms.gle/orRMRurHcRCdbiBRA).
-
 ## Coming soon
 
 With no version yet:
@@ -215,7 +212,7 @@ No dates are promised: things are released when they have been tested.
 
 ## Support the project
 
-NEXUS is free during the beta and is made by one person. If you find it useful, you can support it on **[Ko-fi](https://ko-fi.com/12thmonth)**.
+NEXUS is free during the beta and is made by one person. If you find it useful, you can support it on **[Ko-fi](https://ko-fi.com/12thmonth)** · **[PayPal](https://www.paypal.com/donate/?hosted_button_id=U5Q2FL3UAZW8L)**.
 
 Contributions go to two specific things:
 
@@ -225,6 +222,8 @@ Contributions go to two specific things:
 Supporting does not unlock anything different and does not buy a date: the beta is the same for everyone.
 
 ## Licence
+
+The original [source](source/0.60.0) is available for inspection under [separate terms](source/0.60.0/LICENSE). The [Windows beta licence](LICENSE.md) applies to the executable.
 
 NEXUS is proprietary software. This beta is offered for testing only: see **[LICENSE.md](LICENSE.md)**. It ships with third-party components under their own licences: **[TERCEROS.md](TERCEROS.md)**.
 
@@ -337,8 +336,6 @@ These are the full notes of this version; the app shows a shorter version.
 **On an AMD or Intel card? We need your help**
 
 - Tell us how it goes with the “Give feedback” button. If something from the untested list fails, tell us too.
-- If you can, send the diagnostics as well: “Connection & security” → “Help” → “Export diagnostics” saves a .zip without your user name, your PC's name or full paths. NEXUS never sends it: you attach it yourself to a new issue at github.com/Haitianleo/nexus-beta/issues.
-- GitHub Issues are public: whoever attaches the .zip there is publishing it. The file names your games, so have a look inside first.
 
 NEXUS isn't code-signed: Windows may show SmartScreen (“More info” → “Run anyway”) and the User Account Control prompt with “Unknown publisher”.
 
@@ -348,23 +345,24 @@ NEXUS isn't code-signed: Windows may show SmartScreen (“More info” → “Ru
 
 # Español
 
-**NEXUS AI Ecosystem · Beta 0.59.0** · [English ↑](#nexus-ai-ecosystem--0590-beta) · Windows 11 de 64 bits
+**NEXUS AI Ecosystem · Beta 0.60.0** · [English ↑](#nexus-ai-ecosystem--0600-beta) · Windows 11 de 64 bits
 
 NEXUS es una aplicación gratuita para Windows que te ayuda a ajustar los gráficos de cada juego. Puedes comprobar cómo afectan los cambios a los FPS medios, los fotogramas más lentos y los tirones en tu PC.
 
-**[Descargar NEXUS 0.59.0 para Windows](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe)** · [Novedades](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.59.0-beta) · [Guía de instalación](GUIA.md) · [SHA-256](#descargar)
+**[Descargar NEXUS 0.60.0 para Windows](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe)** · [Novedades](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta) · [Guía de instalación](GUIA.md) · [SHA-256](#descargar)
 
-El instalador se distribuye sin firma digital. Si instalaste la versión preliminar 0.59.0, ya tienes esta misma compilación.
+El instalador se distribuye sin firma digital.
 
 ![Inicio de NEXUS 0.59.0 con los FPS, el 1 % más lento y el uso del PC durante una partida registrada de Phantom Blade Zero](images/home-059.png)
 
-## Novedades de la 0.59.0
+## Novedades de la 0.60.0
 
-- **Decide cuándo aplicar cambios.** En **Juegos**, pulsa **Configurar** junto a **Jugar**. Puedes elegir **Solo recomendar**, **Al cerrar** o **En tiempo real** para cada juego.
-- **Compara la fluidez.** La ficha muestra los FPS medios, el 1 % de fotogramas más lentos y cuántos fotogramas por minuto superan los 50 ms. Si faltan mediciones comparables, el resultado queda pendiente.
-- **Controla la calidad gráfica.** La optimización automática respeta el perfil elegido. Cuando el rendimiento deja margen de forma sostenida, NEXUS puede recuperar detalle poco a poco.
+- **[Consulta el código de la beta](source/0.60.0) y del servicio de comunidad.** Revisa cómo NEXUS lee y modifica los ajustes y qué conexiones realiza. El código original de NEXUS tiene una [licencia de consulta](source/0.60.0/LICENSE).
+- **Comunidad → Perfiles** incluye 185 fichas de juegos. Compara el coste estimado en FPS y el impacto visual de cada opción. Las mediciones de tu PC se muestran por separado.
+- **Comunidad → Chat general** te permite compartir ajustes con otros jugadores. Entra con un alias. Puedes borrar tus mensajes, bloquear o reportar.
+- **Novedades** incluye una encuesta opcional y se puede volver a abrir desde la barra lateral. **Comunidad → Transparencia** explica [qué permisos y datos usa la app](source/0.60.0/PRIVACY.md).
 
-Los cambios en tiempo real dependen del juego, del equipo y del ajuste. Algunos se aplican al volver a iniciar el juego. Aún falta validar los cambios de sombras y texturas en plena partida en juegos comerciales.
+[Descarga el visor sin conexión](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Portable-0.60.0.html) para revisar los ajustes y comparar archivos de tiempos de fotograma sin instalar la aplicación. Abre el HTML descargado en el navegador.
 
 ## Cómo funciona
 
@@ -391,7 +389,7 @@ Las capturas muestran la interfaz pública en inglés con una biblioteca de ejem
 
 NEXUS se ha probado en una NVIDIA GeForce RTX 3080. Las pruebas con Intel y AMD son más limitadas. Esta compilación no incluye ajustes del controlador de AMD. Las opciones del juego y de Windows dependen del título y de tu equipo.
 
-**¿Tienes una gráfica AMD o Intel? Necesito tu ayuda.** No tengo ninguna para probar. En NEXUS ve a **Ajustes → Ayuda → Exportar diagnóstico** y mándame el `.zip`: cómo hacerlo está en [Cuéntame cómo te fue](#cuéntame-cómo-te-fue).
+**¿Tienes una gráfica AMD o Intel?** Si falta una lectura, indica el modelo, el juego y el síntoma. Conserva el diagnóstico en privado.
 
 <details>
 <summary>Guía de ajustes, opciones bloqueadas y archivos del juego</summary>
@@ -469,13 +467,15 @@ Una pregunta habitual es si el antitrampas de un juego detectará NEXUS.
 
 Con los avisos activados, NEXUS comprueba si hay novedades en GitHub al abrir la ventana y cada 30 minutos mientras está abierta. Al pulsar **Actualizar ahora**, descarga el instalador y verifica su SHA-256. Windows pide permiso de administrador. NEXUS se cierra, se actualiza y vuelve a abrirse. Se conservan tus perfiles y copias de seguridad.
 
-En la 0.59.0, si hay un juego abierto cuando llegue una próxima versión, también podrás elegir **Al cerrar el juego**. Puedes gestionar los avisos en **Ajustes → Privacidad**.
+En la 0.60.0, si hay un juego abierto cuando llegue una próxima versión, también podrás elegir **Al cerrar el juego**. Puedes gestionar los avisos en **Ajustes → Privacidad**.
 
 ## Privacidad
 
+El chat y la encuesta de novedades son opcionales e independientes de las estadísticas de uso. Los demás participantes pueden ver los mensajes hasta siete días. La encuesta usa un identificador aleatorio independiente. Los votos caducan a los 90 días. **Ahora no** cierra el aviso sin enviar un voto. Evita publicar datos personales o archivos de diagnóstico. [Detalles de privacidad](source/0.60.0/PRIVACY.md).
+
 Las estadísticas de instalación y uso son opcionales. En una instalación nueva, la casilla del asistente viene desmarcada. Las actualizaciones conservan tu elección. Puedes cambiarla en **Ajustes → Privacidad → Contar uso de forma anónima**.
 
-Con tu permiso, NEXUS envía una confirmación de instalación y comunica actividad cada cinco minutos mientras está abierto. El servicio usa un identificador aleatorio de instalación, la versión y la edición. Cuenta las búsquedas de actualizaciones, los clics de apoyo y de estrella y las respuestas opcionales a la encuesta. Al desactivar las estadísticas, NEXUS elimina el identificador local y deja de enviar datos de uso.
+Con tu permiso, NEXUS envía una confirmación de instalación y comunica actividad cada cinco minutos mientras está abierto. El servicio usa un identificador aleatorio de instalación, la versión y la edición. Cuenta las búsquedas de actualizaciones, los clics de estrella y las valoraciones opcionales de la versión. Al desactivar las estadísticas, NEXUS elimina el identificador local y deja de enviar datos de uso.
 
 Las mediciones de rendimiento y hardware se quedan en tu PC. NEXUS consulta GitHub para las actualizaciones y la información de compatibilidad. También puede descargar portadas. Al exportar un diagnóstico se crea un archivo local. Revísalo antes de compartirlo, especialmente si vas a publicarlo en GitHub.
 
@@ -485,11 +485,11 @@ Windows 11 de 64 bits con una gráfica NVIDIA, AMD o Intel. Los ajustes del cont
 
 ## Descargar
 
-**[NEXUS-Setup-0.59.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe)** · 47,6 MB · [Beta 0.59.0 en GitHub](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.59.0-beta) · [Archivo SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe.sha256)
+**[NEXUS-Setup-0.60.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe)** · 47,6 MB · [Beta 0.60.0 en GitHub](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta) · [Archivo SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe.sha256)
 
 El instalador se distribuye sin firma digital. Windows puede mostrar un aviso de editor desconocido. Compara la huella del archivo con este SHA-256 antes de ejecutarlo.
 
-`93ebc44dc0cf914aa01be518370fc04ee2d89196de7c3bea0a34b406dab43174`
+`ebd6e151b35f84751df374447fe254c5ce4d1ad20669911c5599a8da257bf043`
 
 [Instalación, actualización y restauración de ajustes](GUIA.md)
 
@@ -544,12 +544,6 @@ El botón **Dar mi opinión** dentro de NEXUS abre ese mismo formulario con tus 
 3. Si tienes resultados, una captura de **Fluidez y automatización**.
 4. Qué esperabas y qué pasó.
 
-### ¿Gráfica AMD o Intel? Mándame el diagnóstico
-
-1. Abre **Mi PC** en la 0.59.0 y comprueba qué valores se muestran para tu gráfica.
-2. En NEXUS ve a **Ajustes → Ayuda → Exportar diagnóstico**. Guarda un `.zip` con dónde buscó NEXUS los ajustes de tus juegos, los datos básicos del PC (Windows, procesador, tarjeta gráfica, memoria) y cómo le fue con el controlador de tu tarjeta. No lleva tu nombre de usuario, ni el del PC, ni rutas completas, y NEXUS nunca lo envía.
-3. Adjunta el `.zip` a un aviso nuevo en **[Issues](https://github.com/Haitianleo/nexus-beta/issues)** y di qué tarjeta tienes. **Los Issues de GitHub son públicos: al adjuntar ahí el `.zip` lo estás publicando.** El archivo nombra tus juegos, así que míralo antes. ¿Sin cuenta de GitHub? Cuéntame tu tarjeta y lo que viste en el [formulario de opinión](https://forms.gle/orRMRurHcRCdbiBRA).
-
 ## Próximamente
 
 Sin versión todavía:
@@ -563,7 +557,7 @@ No hay fechas prometidas: se publicará cuando esté probado.
 
 ## Apoyar el proyecto
 
-NEXUS es gratis durante la beta y lo hace una sola persona. Si te resulta útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/12thmonth)**.
+NEXUS es gratis durante la beta y lo hace una sola persona. Si te resulta útil, puedes apoyarlo en **[Ko-fi](https://ko-fi.com/12thmonth)** · **[PayPal](https://www.paypal.com/donate/?hosted_button_id=U5Q2FL3UAZW8L)**.
 
 Las aportaciones van a dos cosas concretas:
 
@@ -573,6 +567,8 @@ Las aportaciones van a dos cosas concretas:
 Apoyar no da acceso a nada distinto ni compra una fecha: la beta es la misma para todos.
 
 ## Licencia
+
+El [código original](source/0.60.0) está disponible para revisión bajo [condiciones específicas](source/0.60.0/LICENSE). El ejecutable tiene su propia [licencia de uso](LICENSE.md).
 
 NEXUS es software propietario. Esta beta se ofrece solo para probarla: consulta **[LICENSE.md](LICENSE.md)**. Incluye componentes de terceros con sus propias licencias: **[TERCEROS.md](TERCEROS.md)**.
 
@@ -682,11 +678,9 @@ Estas son las notas completas de esta versión; la app enseña una versión más
 - Lo de las tarjetas Intel y los datos de las AMD no se ha podido probar en esas tarjetas: no tenemos ninguna. Antes de cada cambio en el controlador NEXUS guarda cómo estaba y después lo comprueba; si algo no va, «Restaurar todo» lo deshace.
 - Documentos en OneDrive: la carpeta se encuentra en el PC de pruebas; falta probarlo con un juego que guarde ahí sus ajustes.
 
-**¿Tienes una gráfica AMD o Intel? Necesitamos tu ayuda**
+**¿Tienes una gráfica AMD o Intel?** Si falta una lectura, indica el modelo, el juego y el síntoma. Conserva el diagnóstico en privado.
 
 - Cuéntanos cómo te va con el botón «Dar mi opinión». Si falla algo de lo que está sin probar, también.
-- Si puedes, manda además el diagnóstico: «Conexión y seguridad» → «Ayuda» → «Exportar diagnóstico» guarda un .zip sin tu nombre de usuario, sin el nombre del PC y sin rutas completas. NEXUS nunca lo envía: lo adjuntas tú a un aviso nuevo en github.com/Haitianleo/nexus-beta/issues.
-- Los Issues de GitHub son públicos: quien adjunta ahí el .zip lo está publicando. El archivo nombra tus juegos, así que míralo antes.
 
 NEXUS no está firmado: Windows puede mostrar SmartScreen («Más información» → «Ejecutar de todas formas») y el aviso de Control de cuentas con «Editor desconocido».
 

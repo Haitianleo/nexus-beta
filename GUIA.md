@@ -1,15 +1,19 @@
-# NEXUS 0.59.0 beta para Windows
+# NEXUS 0.60.0 beta para Windows
 
-[English](GUIDE.md) · **Español** · [Novedades](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.59.0-beta)
+[English](GUIDE.md) · **Español** · [Novedades](https://github.com/Haitianleo/nexus-beta/releases/tag/v0.60.0-beta)
 
 ## 1. Instalar o actualizar
 
-Si hay una actualización disponible, pulsa **Actualizar ahora**. En la 0.59.0, si estás jugando, también puedes elegir **Al cerrar el juego**. Se conservan tus perfiles y copias de seguridad. Si instalaste la versión preliminar 0.59.0, ya tienes esta compilación.
+Si hay una actualización disponible, pulsa **Actualizar ahora**. En la 0.60.0, si estás jugando, también puedes elegir **Al cerrar el juego**. Se conservan tus perfiles y copias de seguridad.
 
-1. Para instalar a mano, descarga [NEXUS-Setup-0.59.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe) (47,6 MB) y el [archivo SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.59.0-beta/NEXUS-Setup-0.59.0.exe.sha256) de la misma publicación.
-2. El instalador se distribuye sin firma digital. Windows puede mostrar un aviso de editor desconocido. Para comprobar la descarga, abre PowerShell en la carpeta de descargas y ejecuta `Get-FileHash .\NEXUS-Setup-0.59.0.exe -Algorithm SHA256`. Si el resultado difiere de la huella publicada, detén la instalación.
+1. Para instalar a mano, descarga [NEXUS-Setup-0.60.0.exe](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe) (47,6 MB) y el [archivo SHA-256](https://github.com/Haitianleo/nexus-beta/releases/download/v0.60.0-beta/NEXUS-Setup-0.60.0.exe.sha256) de la misma publicación.
+2. El instalador se distribuye sin firma digital. Windows puede mostrar un aviso de editor desconocido. Para comprobar la descarga, abre PowerShell en la carpeta de descargas y ejecuta `Get-FileHash .\NEXUS-Setup-0.60.0.exe -Algorithm SHA256`. Si el resultado difiere de la huella publicada, detén la instalación.
 3. Abre el instalador. Windows pide permiso de administrador para instalar o actualizar el servicio local de sensores.
 4. En una instalación nueva, compartir estadísticas de instalación y uso es opcional y viene desactivado. Puedes cambiarlo en **Ajustes → Privacidad**. Si actualizas, se conserva tu elección anterior.
+
+Al abrir la actualización, consulta **Novedades**. Si estás jugando, el aviso espera. Para volver a verlo, pulsa **Novedades** en la barra lateral. En **Comunidad** encontrarás el chat general, las fichas de juegos y las opciones de transparencia.
+
+El chat y la encuesta de novedades son opcionales e independientes de las estadísticas de uso. Los demás participantes pueden ver los mensajes hasta siete días. La encuesta usa un identificador aleatorio independiente. Los votos caducan a los 90 días. **Ahora no** cierra el aviso sin enviar un voto. Evita publicar datos personales o archivos de diagnóstico. [Detalles de privacidad](source/0.60.0/PRIVACY.md).
 
 ## 2. Idioma
 
@@ -69,7 +73,7 @@ Si NEXUS se entera de que un juego usa antitrampas cuando ya le había cambiado 
 
 Con cualquier tarjeta NEXUS puede cambiar los ajustes del propio juego y las opciones gráficas de Windows para ese juego, y mide tus FPS igual.
 
-**¿Tienes una gráfica AMD o Intel?** Ese soporte es nuevo y no tengo ninguna tarjeta así para probarlo. Ayúdame mandando el diagnóstico: **Ajustes → Ayuda → Exportar diagnóstico** guarda un `.zip` (sin tu nombre de usuario, sin el nombre del PC y sin rutas completas; NEXUS nunca lo envía). Adjúntalo a un aviso en [Issues](https://github.com/Haitianleo/nexus-beta/issues) y di qué tarjeta tienes. **Los Issues de GitHub son públicos: al adjuntar ahí el `.zip` lo estás publicando.** El archivo nombra tus juegos, así que míralo antes.
+**¿Tienes una gráfica AMD o Intel?** Si falta una lectura, indica el modelo, el juego y el síntoma. Conserva el diagnóstico en privado.
 
 ## 8. Qué esperar
 
@@ -87,4 +91,4 @@ Entra en **Configuración de Windows → Aplicaciones → Aplicaciones instalada
 | AUTO AI dice que no puede cambiar nada | Ese juego guarda sus ajustes de una forma que NEXUS no puede escribir. Te indica qué cambiar en el menú del juego. |
 | No llega la notificación | Mira si Windows tiene «No molestar» activado (la campana junto al reloj) y si ese tipo de aviso está encendido en **Ajustes → Avisos de Windows**. |
 | El juego va peor | **Restaurar ajustes** y cuéntamelo en el [formulario de opinión](https://forms.gle/orRMRurHcRCdbiBRA) (sin cuenta) o en Issues. |
-| Algo va raro con una gráfica AMD o Intel | **Restaurar ajustes** deshace lo que cambió NEXUS. Después mándame **Exportar diagnóstico** (apartado 7). |
+| Algo va raro con una gráfica AMD o Intel | Usa **Restaurar ajustes**. Describe el problema sin adjuntar archivos privados. |

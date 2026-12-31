@@ -1,0 +1,175 @@
+NEXUS AI Ecosystem - componentes de terceros incluidos con NEXUS
+=========================================================================
+
+LibreHardwareMonitorLib (biblioteca de sensores)
+  Licencia: Mozilla Public License 2.0 (MPL-2.0)
+  Codigo fuente: https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+  Se incluye sin modificar. La MPL-2.0 permite distribuirla junto a software
+  con otra licencia siempre que su codigo fuente siga disponible.
+
+PresentMon (captura de fotogramas)
+  Licencia: MIT
+  Codigo fuente: https://github.com/GameTechDev/PresentMon
+  Copyright (c) Intel Corporation. Se incluye el ejecutable oficial sin modificar.
+
+Ludusavi Manifest (datos: donde guarda cada juego sus ajustes y sus partidas)
+  Licencia: MIT
+  Fuente: https://github.com/mtkennerly/ludusavi-manifest (datos recogidos de PCGamingWiki)
+  Copyright (c) 2020 Matthew T. Kennerly (mtkennerly)
+  Se incluye una version reducida (solo las rutas de Windows), generada con
+  tools/import_ludusavi.py. Permission is hereby granted, free of charge, to any
+  person obtaining a copy of this software and associated documentation files
+  (the "Software"), to deal in the Software without restriction, including
+  without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to permit
+  persons to whom the Software is furnished to do so, subject to the following
+  conditions: The above copyright notice and this permission notice shall be
+  included in all copies or substantial portions of the Software. THE SOFTWARE
+  IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+  INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+  PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+  COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+  IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+  CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+pythonnet (puente Python - .NET)
+  Licencia: MIT
+  Codigo fuente: https://github.com/pythonnet/pythonnet
+
+pywebview (ventana nativa de la aplicacion de escritorio)
+  Licencia: BSD-3-Clause
+  Codigo fuente: https://github.com/r0x0r/pywebview
+  Usa Microsoft Edge WebView2, que forma parte de Windows 11.
+
+hidapi (lectura de mandos por HID)
+  Licencia: BSD (triple licencia GPL-3.0 / BSD / HIDAPI; se usa bajo BSD)
+  Codigo fuente: https://github.com/trezor/cython-hidapi y https://github.com/libusb/hidapi
+
+pywin32 (extensiones de Windows para Python)
+  Licencia: Python Software Foundation License
+  Codigo fuente: https://github.com/mhammond/pywin32
+
+Python
+  Licencia: Python Software Foundation License
+  https://www.python.org/
+
+NO incluido, pero necesario para leer la temperatura de la CPU:
+
+PawnIO (controlador de sistema para acceso a sensores)
+  Licencia: GPL-2.0
+  Codigo fuente: https://github.com/namazso/PawnIO
+  Es un controlador firmado por Microsoft que se instala aparte. NEXUS Service
+  no lo instala ni lo modifica; solo lo usa si esta presente.
+
+Are We Anti-Cheat Yet? - lista de juegos con antitrampas
+  No se incluye en el instalador: NEXUS descarga su lista publica (games.json)
+  como mucho una vez por semana y la guarda en la carpeta de datos del usuario.
+  Licencia: MIT. https://github.com/AreWeAntiCheatYet/AreWeAntiCheatYet
+  Solo se usa para saber que juegos llevan antitrampas y ser mas prudente.
+
+NVIDIA NVAPI - lectura de perfiles del controlador por juego
+  No se incluye ningun archivo de NVIDIA: NEXUS llama a la biblioteca nvapi64.dll
+  que instala el propio controlador. Los identificadores y estructuras usados
+  proceden de las cabeceras publicas de NVAPI (MIT):
+  https://github.com/NVIDIA/nvapi
+  NVIDIA es una marca de NVIDIA Corporation; NEXUS no esta afiliado.
+
+Intel Graphics Control Library (IGCL) - ajustes del controlador de Intel por juego
+  No se incluye ningun archivo de Intel: NEXUS llama a la biblioteca ControlLib.dll
+  que instala el propio controlador de Intel, y solo en equipos con grafica Intel.
+  Las estructuras y los valores usados proceden de la cabecera publica igcl_api.h
+  (https://github.com/intel/drivers.gpu.control-library, commit
+  1db55c364b15649427a71a05d950ab9c1eaf9a07), Copyright (C) 2025 Intel Corporation,
+  usada bajo el Intel Software License Agreement, que se reproduce a continuacion.
+  Intel es una marca de Intel Corporation; NEXUS no esta afiliado.
+
+    Intel Software License Agreement
+    10.07.21
+
+    Use and Redistribution. You may use and redistribute Intel's Control
+    API software and the header files for the Intel(R) Graphics Control
+    Library (collectively, the "Software"), solely for use on Intel
+    platforms, provided the following conditions are met:
+    * Redistributions must reproduce the above copyright notice and the
+      following terms of use in the Software and in the documentation
+      and/or other materials provided with the distribution.
+    * Neither the name of Intel nor the names of its suppliers may be
+      used to endorse or promote products derived from this Software
+      without specific prior written permission.
+    * No reverse engineering, decompilation, or disassembly of Software
+      provided to you in binary form is permitted.
+
+    Third Party Software. The Software may contain Third Party Software.
+    "Third Party Software" is third party software, open source software
+    or other Intel software listed in the "third-party-software.txt" or
+    other similarly named text file that is included with the Software.
+    Third Party Software, even if included with the distribution of the
+    Software, may be governed by separate license terms, including
+    without limitation, third party license terms, open source software
+    notices and terms, and/or other Intel software license terms. These
+    separate license terms solely govern your use of the Third Party
+    Software.
+
+    Ownership. Title to the Software and all copies remain with Intel or
+    its suppliers.
+
+    DISCLAIMER. THIS SOFTWARE IS PROVIDED "AS IS" AND ANY EXPRESS OR
+    IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+    WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+    NON-INFRINGEMENT ARE DISCLAIMED. THIS SOFTWARE IS NOT INTENDED FOR
+    USE IN SYSTEMS OR APPLICATIONS WHERE FAILURE OF THE SOFTWARE MAY
+    CAUSE PERSONAL INJURY OR DEATH AND YOU AGREE THAT YOU ARE FULLY
+    RESPONSIBLE FOR ANY CLAIMS, COSTS, DAMAGES, EXPENSES, AND ATTORNEYS'
+    FEES ARISING OUT OF ANY SUCH USE, EVEN IF ANY CLAIM ALLEGES THAT
+    INTEL WAS NEGLIGENT REGARDING THE DESIGN OR MANUFACTURE OF THE
+    SOFTWARE.
+
+    LIMITATION OF LIABILITY; INDEMNITY. IN NO EVENT WILL INTEL BE LIABLE
+    FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+    CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+    SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR
+    BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+    LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+    NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE. YOU
+    AGREE TO INDEMNIFY, DEFEND, AND HOLD INTEL HARMLESS AGAINST ANY
+    CLAIMS, DAMAGES, AND EXPENSES RESULTING FROM YOUR USE OR
+    UNAUTHORIZED USE OF THE SOFTWARE.
+
+    No support. Intel may make changes to the Software, at any time
+    without notice, and is not obligated to support, update or provide
+    training for the Software.
+
+    Termination. Your right to use the Software is terminated
+    immediately in the event of your breach of this agreement.
+
+    Feedback. Should you provide Intel with comments, modifications,
+    corrections, enhancements or other input ("Feedback") related to the
+    Software Intel will be free to use, disclose, reproduce, license or
+    otherwise distribute or exploit the Feedback in its sole discretion
+    without any obligations or restrictions of any kind, including
+    without limitation, intellectual property rights or licensing
+    obligations.
+
+    Compliance with laws. You agree to comply with all applicable laws
+    and regulations governing your use, transfer, import or export (or
+    prohibition thereof) of the Software.
+
+    Governing law. All disputes will be governed by the laws of the
+    United States of America and the State of Delaware without reference
+    to conflict of law principles and subject to the exclusive
+    jurisdiction of the state or federal courts sitting in the State of
+    Delaware, and each party agrees that it submits to the personal
+    jurisdiction and venue of those courts and waives any objections.
+    The United Nations Convention on Contracts for the International
+    Sale of Goods (1980) is specifically excluded and will not apply to
+    the Software.
+
+    Severability. The parties intend that if a court holds that any
+    provision of this agreement is invalid or unenforceable under
+    applicable law, the court will modify the provision to the minimum
+    extent necessary to make it valid and enforceable or sever and
+    delete the provision from this agreement. Any change to or deletion
+    of a provision of this agreement under this Section will not affect
+    the validity or enforceability of the remainder of this agreement,
+    which will continue in full force and effect.

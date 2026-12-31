@@ -1,0 +1,4500 @@
+{
+  "note": "Guide estimates for ranking only. No user records or benchmark claims.",
+  "games": {
+    "steam:1636440": {
+      "name": "SILENT HILL: Townfall",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Fog Quality"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Global Illumination"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflections"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        },
+        "Ray tracing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Raytracing"
+        }
+      }
+    },
+    "steam:2807960": {
+      "name": "Battlefield 6",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetric Quality"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Reflection Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Local Light & Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Mesh Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:3219630": {
+      "name": "Halloween: The Game",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflection Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage Quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        },
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ray Tracing"
+        }
+      }
+    },
+    "steam:4115450": {
+      "name": "Phantom Blade Zero",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Ray Tracing Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "High-Quality Hair"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Lighting Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Reflection Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Environment Texture Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti-Aliasing Quality"
+        }
+      }
+    },
+    "steam:1091500": {
+      "name": "Cyberpunk 2077",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Ray Tracing"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Screen Space Reflections Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetric Fog Resolution"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Volumetric Cloud Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Cascaded Shadows Range"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:730": {
+      "name": "Counter-Strike 2",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Shadow Quality"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Multisampling Anti-Aliasing Mode"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shader Detail"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Filtering Mode"
+        }
+      }
+    },
+    "steam:1086940": {
+      "name": "Baldur's Gate 3",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Fog Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Model Quality"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Cloud Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Instance Distance"
+        }
+      }
+    },
+    "steam:1174180": {
+      "name": "Red Dead Redemption 2",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "MSAA"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflection Quality"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Volumetrics Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Lighting Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Tessellation Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anisotropic Filtering"
+        }
+      }
+    },
+    "steam:1245620": {
+      "name": "ELDEN RING",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Ray Tracing Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Volumetric Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Grass Quality"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "SSAO"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:1030300": {
+      "name": "Hollow Knight: Silksong",
+      "categories": {
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Particle Effects"
+        }
+      }
+    },
+    "steam:570": {
+      "name": "Dota 2",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:578080": {
+      "name": "PUBG: BATTLEGROUNDS",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Post-Processing"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadows"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage"
+        }
+      }
+    },
+    "steam:252490": {
+      "name": "Rust",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Cascades"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Water Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Object Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Draw Distance"
+        }
+      }
+    },
+    "steam:3240220": {
+      "name": "Grand Theft Auto V Enhanced",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Ray Traced Reflections"
+        }
+      }
+    },
+    "steam:359550": {
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shading Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "LOD Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:236390": {
+      "name": "War Thunder",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Draw Distance"
+        }
+      }
+    },
+    "steam:2767030": {
+      "name": "Marvel Rivals",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflection Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Effects Detail"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Detail"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Model Detail"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Detail"
+        }
+      }
+    },
+    "steam:381210": {
+      "name": "Dead by Daylight",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage Quality"
+        }
+      }
+    },
+    "steam:322330": {
+      "name": "Don't Starve Together",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "HDR"
+        }
+      }
+    },
+    "steam:221100": {
+      "name": "DayZ",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Object Detail"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Detail"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Postprocess Quality"
+        }
+      }
+    },
+    "steam:227300": {
+      "name": "Euro Truck Simulator 2",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Mirror detail"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-aliasing"
+        }
+      }
+    },
+    "steam:1623730": {
+      "name": "Palworld",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Grass Details"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1361210": {
+      "name": "Warhammer 40,000: Darktide",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ray tracing"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ray traced reflections"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "RTX global illumination"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Max Ragdolls"
+        }
+      }
+    },
+    "steam:892970": {
+      "name": "Valheim",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Level of Detail"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "SSAO"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Depth of Field (DOF)"
+        }
+      }
+    },
+    "steam:2300320": {
+      "name": "Farming Simulator 25",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:108600": {
+      "name": "Project Zomboid",
+      "categories": {
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Lighting Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Fog"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Show 3D Objects"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Compression"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Environment Reflections"
+        }
+      }
+    },
+    "steam:289070": {
+      "name": "Sid Meier's Civilization VI",
+      "categories": {
+        "Iluminación": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "High Resolution Assets"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": null,
+          "menu": "High Quality Visual Effects"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": null,
+          "menu": "High Quality Shader"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Reflections"
+        }
+      }
+    },
+    "steam:105600": {
+      "name": "Terraria",
+      "categories": {
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Quality"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Background"
+        }
+      }
+    },
+    "steam:489830": {
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        }
+      }
+    },
+    "steam:2246340": {
+      "name": "Monster Hunter Wilds",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Ray Tracing"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadow distance"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Volumetric fog"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Render distance"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient light quality"
+        }
+      }
+    },
+    "steam:1203620": {
+      "name": "Enshrouded",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Voxel Detail Models"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Fog"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "SSAO"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Small Foliage"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Reflections"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Resolution"
+        }
+      }
+    },
+    "steam:261550": {
+      "name": "Mount & Blade II: Bannerlord",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Type"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Environment Detail"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Water Quality"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Particle Quality"
+        }
+      }
+    },
+    "steam:3241660": {
+      "name": "R.E.P.O.",
+      "categories": {
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Post Processing"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Textures"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:2344520": {
+      "name": "Diablo IV",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "SSAO Quality"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Reflection Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Fog Quality"
+        }
+      }
+    },
+    "steam:292030": {
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Ray Traced Global Illumination"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "NVIDIA HairWorks"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Foliage Visibility Range"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ray Traced Reflections"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        }
+      }
+    },
+    "steam:553850": {
+      "name": "HELLDIVERS 2",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Particle Quality"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflection Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Render Distance"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:251570": {
+      "name": "7 Days to Die",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Dynamic Mesh"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflection Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "SSAO"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Motion Blur"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows Distance"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:594650": {
+      "name": "Hunt: Showdown 1896",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Fog Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Object Quality"
+        }
+      }
+    },
+    "steam:39210": {
+      "name": "FINAL FANTASY XIV Online",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Resolution"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Grass Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:1771300": {
+      "name": "Kingdom Come: Deliverance II",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Vegetation detail"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Textures"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Volumetric effects detail"
+        }
+      }
+    },
+    "steam:582010": {
+      "name": "Monster Hunter: World",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volume Rendering Quality"
+        },
+        "Sombras": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:526870": {
+      "name": "Satisfactory",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "VFX Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:2399830": {
+      "name": "ARK: Survival Ascended",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination Quality"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "General Shadows"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Foliage Quality"
+        }
+      }
+    },
+    "steam:1407200": {
+      "name": "World of Tanks",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadows quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Water quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Terrain quality"
+        }
+      }
+    },
+    "steam:376210": {
+      "name": "The Isle",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Lumen"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadows"
+        }
+      }
+    },
+    "steam:218620": {
+      "name": "PAYDAY 2",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Resolution"
+        }
+      }
+    },
+    "steam:552990": {
+      "name": "World of Warships",
+      "categories": {
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflections"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Effects Quality"
+        }
+      }
+    },
+    "steam:2358720": {
+      "name": "Black Myth: Wukong",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Full Ray Tracing"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Post-Effects Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "View Distance Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti-Aliasing Quality"
+        }
+      }
+    },
+    "steam:2183900": {
+      "name": "Warhammer 40,000: Space Marine 2",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadows"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Screen Space Reflections"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Volumetrics"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Effects"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:990080": {
+      "name": "Hogwarts Legacy",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Ray Tracing Reflections"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:2001120": {
+      "name": "Split Fiction",
+      "categories": {
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:377160": {
+      "name": "Fallout 4",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Distance"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "God Rays Quality"
+        }
+      }
+    },
+    "steam:739630": {
+      "name": "Phasmophobia",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Screen Space Illumination"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Fog Quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Resolution"
+        }
+      }
+    },
+    "steam:2050650": {
+      "name": "Resident Evil 4",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ray Tracing"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Hair Strands"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Volumetric Lighting"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:244210": {
+      "name": "Assetto Corsa",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflections Resolution"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "MSAA"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadow Resolution"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "World Details"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anisotropic Filtering"
+        }
+      }
+    },
+    "steam:949230": {
+      "name": "Cities: Skylines II",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Level of Detail"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetrics Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Depth of Field Mode"
+        }
+      }
+    },
+    "steam:1551360": {
+      "name": "Forza Horizon 5",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Night Shadows"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "SSAO Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflection Quality"
+        }
+      }
+    },
+    "steam:602960": {
+      "name": "Barotrauma",
+      "categories": {
+        "Iluminación": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Lighting resolution"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Particle limit"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Shadow resolution"
+        }
+      }
+    },
+    "steam:1446780": {
+      "name": "Monster Hunter Rise",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Volume Rendering Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Mesh Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:1874880": {
+      "name": "Arma Reforger",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Detail"
+        }
+      }
+    },
+    "steam:393380": {
+      "name": "Squad",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Textures"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Particles"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        }
+      }
+    },
+    "steam:3164500": {
+      "name": "Schedule I",
+      "categories": {
+        "Iluminación": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "God Rays"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:306130": {
+      "name": "The Elder Scrolls Online",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Particle Suppression Distance"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Water Reflection Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1643320": {
+      "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadows Quality"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Post-Processing"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Antialiasing"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shading Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Foliage Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Object Details"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:275850": {
+      "name": "No Man's Sky",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "HBAO"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Anisotropic Filtering"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Light Shafts"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Terrain Tessellation"
+        }
+      }
+    },
+    "steam:529340": {
+      "name": "Victoria 3",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Anti-aliasing"
+        }
+      }
+    },
+    "steam:12210": {
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Texture Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflection Resolution"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Water Quality"
+        }
+      }
+    },
+    "steam:518790": {
+      "name": "theHunter: Call of the Wild",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadows"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Terrain Detail Tessellation"
+        }
+      }
+    },
+    "steam:270880": {
+      "name": "American Truck Simulator",
+      "categories": {
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "SSAO"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflection scaling"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Mirror distance"
+        }
+      }
+    },
+    "steam:2479810": {
+      "name": "Gray Zone Warfare",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Foliage Quality"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Resolution"
+        }
+      }
+    },
+    "steam:1326470": {
+      "name": "Sons Of The Forest",
+      "categories": {
+        "Sombras": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Contact Shadows"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Screen Space Reflection"
+        }
+      }
+    },
+    "steam:779340": {
+      "name": "Total War: THREE KINGDOMS",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Unit Size"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Screen Space Reflections"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Unlimited Video Memory"
+        }
+      }
+    },
+    "steam:1943950": {
+      "name": "Escape the Backrooms",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Post Processing"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Foliage Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:761890": {
+      "name": "Albion Online",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Show Effects"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Screen Space Ambient Occlusion"
+        }
+      }
+    },
+    "steam:107410": {
+      "name": "Arma 3",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Object"
+        }
+      }
+    },
+    "steam:1465360": {
+      "name": "SnowRunner",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Terrain Draw Distance"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:814380": {
+      "name": "Sekiro: Shadows Die Twice - GOTY Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "SSAO"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Antialiasing Application"
+        }
+      }
+    },
+    "steam:2215430": {
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Terrain Detail"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Screen Space Reflections"
+        }
+      }
+    },
+    "steam:2221490": {
+      "name": "Tom Clancy's The Division 2",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Volumetric Fog"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Local Reflection Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Particle Detail"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Vegetation Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Projected Texture Resolution"
+        }
+      }
+    },
+    "steam:1374490": {
+      "name": "RuneScape: Dragonwilds",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadows"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Bloom"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Ambient Occlusion"
+        }
+      }
+    },
+    "steam:239140": {
+      "name": "Dying Light",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Map Size"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Quality"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Anti-Aliasing"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Motion Blur"
+        }
+      }
+    },
+    "steam:1677280": {
+      "name": "Company of Heroes 3",
+      "categories": {
+        "Texturas": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Textures"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Physics"
+        }
+      }
+    },
+    "steam:2456740": {
+      "name": "inZOI",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ray Tracing"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Global Illumination Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Character Display Distance"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflection Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Background Detail Quality"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Effects Quality"
+        }
+      }
+    },
+    "steam:1903340": {
+      "name": "Clair Obscur: Expedition 33",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        }
+      }
+    },
+    "steam:4700": {
+      "name": "Total War: MEDIEVAL II – Definitive Edition",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Unit Detail"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Detail"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Campaign Reflections"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:8500": {
+      "name": "EVE Online",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:233860": {
+      "name": "Kenshi",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View distance"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Terrain detail"
+        }
+      }
+    },
+    "steam:2909400": {
+      "name": "FINAL FANTASY VII REBIRTH",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Background Model Detail"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Texture Resolution"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Effect Details"
+        },
+        "Sombras": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Character Shadow Display Distance"
+        }
+      }
+    },
+    "steam:1363080": {
+      "name": "Manor Lords",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Bounced Light Approximation"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Terrain Texture Resolution"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Volumetric Clouds"
+        }
+      }
+    },
+    "steam:22380": {
+      "name": "Fallout: New Vegas",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Antialiasing"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Depth of Field"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Object Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anisotropic Filtering"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Grass Fade"
+        }
+      }
+    },
+    "steam:379430": {
+      "name": "Kingdom Come: Deliverance",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Lighting"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadows"
+        }
+      }
+    },
+    "steam:400750": {
+      "name": "Call to Arms - Gates of Hell: Ostfront",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Depth of field"
+        }
+      }
+    },
+    "steam:1284210": {
+      "name": "Guild Wars 2",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Character Model Limit"
+        }
+      }
+    },
+    "steam:244850": {
+      "name": "Space Engineers",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Voxel Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Grass Density"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:883710": {
+      "name": "Resident Evil 2",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetric Lighting"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:570940": {
+      "name": "DARK SOULS: REMASTERED",
+      "categories": {
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-aliasing"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Depth of Field"
+        }
+      }
+    },
+    "steam:1716740": {
+      "name": "Starfield",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetric Lighting"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflections"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Particle Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Grass Quality"
+        }
+      }
+    },
+    "steam:1286830": {
+      "name": "STAR WARS: The Old Republic",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Map Resolution"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:1659040": {
+      "name": "HITMAN World of Assassination",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "SSAO"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "SSR Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Level of Detail"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1259420": {
+      "name": "Days Gone",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Lighting Quality"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Cloud and Fog Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Foliage Draw Distance"
+        }
+      }
+    },
+    "steam:2406770": {
+      "name": "Bodycam",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Global Illumination"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflections"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "View Distance"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Post Processing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Textures"
+        }
+      }
+    },
+    "steam:1593500": {
+      "name": "God of War",
+      "categories": {
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        }
+      }
+    },
+    "steam:1328670": {
+      "name": "Mass Effect Legendary Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Dynamic Shadows"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Antialiasing"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Motion Blur"
+        }
+      }
+    },
+    "steam:534380": {
+      "name": "Dying Light 2 Stay Human: Reloaded Edition",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Raytracing"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Reflections Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Sun Shadows Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Fog Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient Occlusion Quality"
+        }
+      }
+    },
+    "steam:668580": {
+      "name": "Atomic Heart",
+      "categories": {
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Number of Objects"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Depth of Field"
+        }
+      }
+    },
+    "steam:812140": {
+      "name": "Assassin's Creed Odyssey",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetric Clouds"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Environment Details"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Detail"
+        }
+      }
+    },
+    "steam:219990": {
+      "name": "Grim Dawn",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anisotropic Filtering"
+        }
+      }
+    },
+    "steam:1817070": {
+      "name": "Marvel's Spider-Man Remastered",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Ray-Traced Reflections"
+        }
+      }
+    },
+    "steam:2322010": {
+      "name": "God of War Ragnarök",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Tessellation"
+        }
+      }
+    },
+    "steam:552520": {
+      "name": "Far Cry 5",
+      "categories": {
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Water"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:325610": {
+      "name": "Total War: ATTILA",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflections"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Unit Size"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Trees"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadows"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Particle Effects"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Texture Resolution"
+        }
+      }
+    },
+    "steam:304390": {
+      "name": "For Honor",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Supersampling"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Dynamic Reflections"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Geometry Detail"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Ambient Occlusion"
+        }
+      }
+    },
+    "steam:220200": {
+      "name": "Kerbal Space Program",
+      "categories": {
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:232090": {
+      "name": "Killing Floor 2",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Realtime Reflections"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anisotropic Filtering"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Character Detail"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Depth of Field"
+        }
+      }
+    },
+    "steam:2208920": {
+      "name": "Assassin's Creed Valhalla",
+      "categories": {
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "World Details"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Volumetric Clouds"
+        }
+      }
+    },
+    "steam:49520": {
+      "name": "Borderlands 2",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "PhysX Effects"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Game Detail"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Foliage Distance"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "FXAA"
+        }
+      }
+    },
+    "steam:1184370": {
+      "name": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "HBAO"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "SSR"
+        }
+      }
+    },
+    "steam:335300": {
+      "name": "DARK SOULS II: Scholar of the First Sin",
+      "categories": {
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:268500": {
+      "name": "XCOM 2",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Depth of Field"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Draw Distance"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Screen Space Reflections"
+        }
+      }
+    },
+    "steam:231430": {
+      "name": "Company of Heroes 2",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Anti-aliasing"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Physics"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Detail"
+        }
+      }
+    },
+    "steam:805550": {
+      "name": "Assetto Corsa Competizione",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Contact Shadows"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Mirror Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Mirror View Distance"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Volumetric Fog"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Antialiasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Car LOD Quality"
+        }
+      }
+    },
+    "steam:1250410": {
+      "name": "Microsoft Flight Simulator (2020) 40th Anniversary Edition",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Terrain Level of Detail"
+        }
+      }
+    },
+    "steam:552500": {
+      "name": "Warhammer: Vermintide 2",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Transparency Resolution"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:392160": {
+      "name": "X4: Foundations",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadows"
+        },
+        "Reflejos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Reflections"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Glow Quality"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": null,
+          "menu": "SSAO"
+        }
+      }
+    },
+    "steam:10500": {
+      "name": "Total War: EMPIRE – Definitive Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Hardware Shadows"
+        }
+      }
+    },
+    "steam:2124490": {
+      "name": "SILENT HILL 2",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Ray Tracing"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:427410": {
+      "name": "Abiotic Factor",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": null,
+          "menu": "View Distance"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Post-Processing"
+        }
+      }
+    },
+    "steam:916440": {
+      "name": "Anno 1800",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Lighting Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Distance"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Water Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Terrain Quality"
+        }
+      }
+    },
+    "steam:1196590": {
+      "name": "Resident Evil Village",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Ambient Occlusion"
+        }
+      }
+    },
+    "steam:447040": {
+      "name": "Watch_Dogs 2",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Extra Details"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Water"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Filtering"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Terrain"
+        }
+      }
+    },
+    "steam:1888930": {
+      "name": "The Last of Us Part I",
+      "categories": {
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Motion Blur"
+        }
+      }
+    },
+    "steam:2420110": {
+      "name": "Horizon Forbidden West Complete Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Clouds Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1180380": {
+      "name": "Stay Out",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Drenching Equipment"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Dynamic Shadows"
+        }
+      }
+    },
+    "steam:2651280": {
+      "name": "Marvel's Spider-Man 2",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Raytracing Preset"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Screen Space Reflections"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Level of Detail"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Weather Particle Quality"
+        }
+      }
+    },
+    "steam:1240440": {
+      "name": "Halo Infinite",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflections"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Volumetric fog"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Texture quality"
+        }
+      }
+    },
+    "steam:2231380": {
+      "name": "Tom Clancy's Ghost Recon Breakpoint",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Draw Distance"
+        }
+      }
+    },
+    "steam:391220": {
+      "name": "Rise of the Tomb Raider",
+      "categories": {
+        "Antialiasing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Ambient Occlusion"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "PureHair"
+        }
+      }
+    },
+    "steam:397540": {
+      "name": "Borderlands 3",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Volumetric Fog"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Draw Distance"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Screen Space Reflections"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Environment Detail"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anisotropic Filtering"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti Aliasing"
+        }
+      }
+    },
+    "steam:460930": {
+      "name": "Tom Clancy's Ghost Recon Wildlands",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Subsurface Scattering"
+        },
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Level of Detail"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Draw Distance"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:412020": {
+      "name": "Metro Exodus",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Ray Tracing"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "HairWorks"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:220": {
+      "name": "Half-Life 2",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Water detail"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow detail"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture detail"
+        }
+      }
+    },
+    "steam:418370": {
+      "name": "Resident Evil 7 Biohazard",
+      "categories": {
+        "Iluminación": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Ambient Occlusion"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Anti-Aliasing"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Effects Rendering"
+        }
+      }
+    },
+    "steam:1268750": {
+      "name": "Starship Troopers: Extermination",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Global Illumination"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Reflection Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Shadows"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Effects"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": null,
+          "menu": "View Distance"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Textures"
+        }
+      }
+    },
+    "steam:632470": {
+      "name": "Disco Elysium - The Final Cut",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Dynamic Shadow Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:976310": {
+      "name": "Mortal Kombat 11",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Lighting"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:703080": {
+      "name": "Planet Zoo",
+      "categories": {
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Water Reflections"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Terrain Geometry"
+        }
+      }
+    },
+    "steam:690830": {
+      "name": "Foundation",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadows"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Depth of Field"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Trees' Dance"
+        }
+      }
+    },
+    "steam:1336490": {
+      "name": "Against the Storm",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:516750": {
+      "name": "My Summer Car",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Sun shadows"
+        }
+      }
+    },
+    "steam:4262460": {
+      "name": "ROB RUN",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "HBAO"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-aliasing"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Post-processing"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Level of Detail"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Environment Reflections"
+        },
+        "Distancia de dibujado": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Grass"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:230410": {
+      "name": "Warframe",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "GPU Particles"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Volumetric Lighting"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Local Reflections"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anisotropic Filtering"
+        }
+      }
+    },
+    "steam:394360": {
+      "name": "Hearts of Iron IV",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadows"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflections"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "High Quality Pixel Shaders"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "3D Buildings"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "3D Trees"
+        }
+      }
+    },
+    "steam:1364780": {
+      "name": "Street Fighter 6",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Screen Space Reflections"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:4000": {
+      "name": "Garry's Mod",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Water Detail"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Detail"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shader Detail"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Antialiasing mode"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Model Detail"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Detail"
+        }
+      }
+    },
+    "steam:2622380": {
+      "name": "ELDEN RING NIGHTREIGN",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Volumetric Lighting Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Effects Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Antialiasing Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflection Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:284160": {
+      "name": "BeamNG.drive",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Dynamic Reflections"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadows Visibility"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Local Lights Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Mesh Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anisotropic Filtering"
+        }
+      }
+    },
+    "steam:813780": {
+      "name": "Age of Empires II: Definitive Edition",
+      "categories": {
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:304930": {
+      "name": "Unturned",
+      "categories": {
+        "Texturas": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Triplanar Mapping"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Bloom"
+        }
+      }
+    },
+    "steam:548430": {
+      "name": "Deep Rock Galactic",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Effects"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": null,
+          "menu": "Volumetric Fog Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflection Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Resolution"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Anti-Aliasing Quality"
+        }
+      }
+    },
+    "steam:346110": {
+      "name": "ARK: Survival Evolved",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "General Shadows"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Draw Distance"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:427520": {
+      "name": "Factorio",
+      "categories": {
+        "Texturas": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Sprite resolution"
+        }
+      }
+    },
+    "steam:8930": {
+      "name": "Sid Meier's Civilization V",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Fog of War Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:1466860": {
+      "name": "Age of Empires IV: Anniversary Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Texture Detail"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Animation Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Geometry Detail"
+        }
+      }
+    },
+    "steam:513710": {
+      "name": "SCUM",
+      "categories": {
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Foliage Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:255710": {
+      "name": "Cities: Skylines",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Level of Detail"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Anti-aliasing"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1687950": {
+      "name": "Persona 5 Royal",
+      "categories": {
+        "Efectos": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Depth of Field"
+        }
+      }
+    },
+    "steam:374320": {
+      "name": "DARK SOULS III",
+      "categories": {
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Depth of Field"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1621690": {
+      "name": "Core Keeper",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "Light quality"
+        }
+      }
+    },
+    "steam:311210": {
+      "name": "Call of Duty: Black Ops III",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Volumetric Lighting"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Order Independent Transparency"
+        },
+        "Sombras": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Shadow Map Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Mesh Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:435150": {
+      "name": "Divinity: Original Sin 2 - Definitive Edition",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Light Shadows"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Foliage Draw"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Depth of Field"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Ambient Occlusion"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Reflections"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1599340": {
+      "name": "Lost Ark",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Particle Quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        },
+        "Geometría y detalle": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Character Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1778820": {
+      "name": "TEKKEN 8",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Effects Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Background Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:1462040": {
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "categories": {
+        "Texturas": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Texture Resolution"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Resolution"
+        }
+      }
+    },
+    "steam:2161700": {
+      "name": "Persona 3 Reload",
+      "categories": {
+        "Reflejos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Reflections"
+        },
+        "Sombras": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Shadow Quality"
+        }
+      }
+    },
+    "steam:242760": {
+      "name": "The Forest",
+      "categories": {
+        "Texturas": {
+          "cost": 1,
+          "visual": null,
+          "menu": "Texture Quality"
+        }
+      }
+    },
+    "steam:305620": {
+      "name": "The Long Dark",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Vegetation Density"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "SSAO"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Post FX"
+        }
+      }
+    },
+    "steam:881020": {
+      "name": "Granblue Fantasy: Relink",
+      "categories": {
+        "Iluminación": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Rendering"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Textures"
+        }
+      }
+    },
+    "steam:686810": {
+      "name": "Hell Let Loose",
+      "categories": {
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Distancia de dibujado": {
+          "cost": 3,
+          "visual": 3,
+          "menu": "View Distance"
+        },
+        "Efectos": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Film Grain"
+        },
+        "Iluminación": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Hardware Lumen"
+        }
+      }
+    },
+    "steam:356190": {
+      "name": "Middle-earth: Shadow of War",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Lighting Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": null,
+          "menu": "Mesh Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Texture Filtering"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Depth of Field"
+        }
+      }
+    },
+    "steam:1850570": {
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "categories": {
+        "Geometría y detalle": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Model Detail"
+        },
+        "Sombras": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Shadow Resolution"
+        },
+        "Reflejos": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Screen Space Reflections"
+        },
+        "Iluminación": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Ambient Occlusion"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Depth of Field"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Memory / Texture Quality"
+        }
+      }
+    },
+    "steam:208650": {
+      "name": "Batman: Arkham Knight",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Interactive Paper Debris"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 2,
+          "menu": "Texture Filtering"
+        }
+      }
+    },
+    "steam:477160": {
+      "name": "Human Fall Flat",
+      "categories": {
+        "Sombras": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Shadow Quality"
+        },
+        "Antialiasing": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:924970": {
+      "name": "Back 4 Blood",
+      "categories": {
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Post Processing Quality"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 3,
+          "menu": "Shadow Quality"
+        },
+        "Texturas": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Texture Quality"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Anti-Aliasing"
+        }
+      }
+    },
+    "steam:323190": {
+      "name": "Frostpunk",
+      "categories": {
+        "Iluminación": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Global Illumination"
+        },
+        "Efectos": {
+          "cost": 3,
+          "visual": 1,
+          "menu": "Ambient Occlusion"
+        },
+        "Sombras": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Shadows"
+        },
+        "Antialiasing": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Fullscreen AA"
+        }
+      }
+    },
+    "steam:2623190": {
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "categories": {
+        "Ray tracing": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Lumen Hardware RT"
+        },
+        "Iluminación": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Global Illumination"
+        },
+        "Sombras": {
+          "cost": 3,
+          "visual": 2,
+          "menu": "Shadow Quality"
+        },
+        "Reflejos": {
+          "cost": 2,
+          "visual": 2,
+          "menu": "Reflections"
+        },
+        "Distancia de dibujado": {
+          "cost": 2,
+          "visual": 1,
+          "menu": "Foliage Quality"
+        },
+        "Efectos": {
+          "cost": 1,
+          "visual": 1,
+          "menu": "Effects Quality"
+        },
+        "Texturas": {
+          "cost": 1,
+          "visual": 3,
+          "menu": "Texture Quality"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+name: Verify NEXUS for Windows
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-2022
+    timeout-minutes: 35
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Verify public inventory and profiles
+        run: python -B tools/check_public.py
+      - name: Install test and packaging dependencies
+        run: python -m pip install -r windows-agent/requirements-build.txt
+      - name: Run tests without accessing real game settings
+        working-directory: windows-agent
+        run: python -B -m pytest -q -p no:cacheprovider tests
+      - name: Check scripts
+        shell: pwsh
+        run: |
+          Get-ChildItem windows-agent/nexus_desktop/ui/*.js | ForEach-Object {
+            node --check $_.FullName
+            if ($LASTEXITCODE) {throw "JavaScript syntax error"}
+          }
+      - name: Fetch verified Windows dependencies
+        shell: pwsh
+        run: ./tools/dependencies.ps1 -Target "$env:RUNNER_TEMP/deps"
+      - name: Build the independent ooz reader
+        shell: pwsh
+        run: ./tools/build-ooz.ps1 -Target "$env:RUNNER_TEMP/native"
+      - name: Build the Windows desktop, agent, service and offline viewer
+        shell: pwsh
+        run: |
+          $deps="$env:RUNNER_TEMP/deps"
+          $sensors=Get-Content "$deps/sensors-path.txt" -First 1
+          ./windows-agent/packaging/build.ps1 -Output "$env:RUNNER_TEMP/nexus" -SensorsDir $sensors -PresentMon "$deps/PresentMon-2.6.0-x64.exe" -Ooz "$env:RUNNER_TEMP/native/ooz"
+          python -B tools/build_portable.py "$env:RUNNER_TEMP/NEXUS-Portable.html"
+      - name: Verify source inventory again
+        run: python -B tools/check_public.py
+      # Keep test uploads separate from releases. No automatic distribution.
+      - name: Save review artifacts for maintainers
+        if: github.event.repository.private == true
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nexus-windows-review
+          retention-days: 5
+          path: |
+            ${{ runner.temp }}/nexus/NEXUS/
+            ${{ runner.temp }}/NEXUS-Portable.html

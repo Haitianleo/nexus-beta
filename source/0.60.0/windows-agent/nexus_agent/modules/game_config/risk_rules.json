@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updated": "2026-11-26",
+  "about": "Evidencias verificables sobre modificaciones gráficas por juego. Solo entra lo que tenga fuente (URL de las reglas o de un comunicado oficial) y fecha. Sin evidencia, NEXUS clasifica como UNKNOWN o WARNING, nunca como RESTRICTED. Formato de cada juego: {\"match\": {\"steam_appids\": [\"123\"], \"names\": [\"Nombre\"]}, \"policy_url\": \"https://...\", \"documentation\": [\"https://...\"], \"rules\": [{\"level\": \"RESTRICTED\", \"kinds\": [\"grass\", \"fog\"], \"cvar_pattern\": \"opcional\", \"summary\": \"qué dice\", \"source\": \"https://...\", \"date\": \"AAAA-MM-DD\"}]}. Tipos: grass, foliage, fog, shadows, particles, effects, lod, draw_distance, post_process, ambient_occlusion, lighting.",
+  "games": []
+}

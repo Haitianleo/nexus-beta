@@ -1,0 +1,49 @@
+#nx60dialog{font:14px/1.5 "Segoe UI",sans-serif;border:1px solid #28445d;border-radius:22px;width:min(524px,94vw);max-height:93vh;overflow:auto;padding:30px;color:#f2f8ff;background:radial-gradient(ellipse 85% 48% at 89% 0%,#11304a,transparent),#0a1828;box-shadow:0 26px 110px #0009;text-align:left}
+#nx60dialog::backdrop{background:#020915b8;backdrop-filter:blur(6px)}
+#nx60dialog *{box-sizing:border-box}
+#nx60dialog button,#nx60-side button{border:0;background:none;color:inherit;cursor:pointer;font:inherit}
+#nx60dialog button:focus-visible,#nx60-side button:focus-visible{outline:2px solid #34e1f3;outline-offset:3px}
+#nx60dialog .x{position:absolute;right:18px;top:15px;width:32px;height:32px;border-radius:12px;color:#a5b8cb;font-size:21px}
+#nx60dialog .x:hover{background:#ffffff12;color:#fff}
+#nx60dialog .tag{display:flex;gap:8px;align-items:center;font-size:11px;font-weight:700;letter-spacing:1.65px;color:#39deee}
+#nx60dialog .tag span{background:#102e44;border:1px solid #194864;border-radius:6px;padding:2px 8px;letter-spacing:.4px}
+#nx60dialog h2{font-size:28px;line-height:1.19;font-weight:720;letter-spacing:-.85px;margin:15px 0 17px}
+#nx60dialog h3{font-size:17px;line-height:1.4;margin:0 0 14px}
+#nx60dialog p{font-size:14px;color:#adbed0;margin:4px 0 0;line-height:1.5}
+#nx60dialog .row60{display:flex;gap:14px;margin:19px 0;align-items:flex-start}
+#nx60dialog .row60 b{font-size:15px}
+#nx60dialog .glyph{height:42px;width:42px;display:grid;place-items:center;color:#28e7f6;background:#0b3042;border-radius:13px;flex-shrink:0}
+#nx60dialog svg{width:24px;height:24px}
+#nx60dialog .row60:nth-of-type(3) .glyph{color:#8ebcff;background:#142f51}
+#nx60dialog .row60:nth-of-type(4) .glyph{color:#5debc8;background:#103333}
+#nx60dialog .prompt{border-top:1px solid #253c50;margin-top:23px;padding-top:20px}
+#nx60dialog .choices,#nx60-side .choices{display:flex;gap:10px}
+#nx60dialog .choices button,#nx60-side button{font-weight:650;color:#dbebfb;background:#112537;border:1px solid #2c475f;border-radius:11px;min-height:43px;flex:1}
+#nx60dialog .choices button:first-child{background:#26e0ec;color:#031c29;border-color:#26e0ec}
+#nx60dialog button:hover,#nx60-side button:hover{filter:brightness(1.18)}
+#nx60dialog .later{color:#a5bbcf;font-size:13px;display:block;margin:14px auto -4px;padding:4px 10px}
+#nx60dialog button:disabled{opacity:.65;cursor:wait}
+#nx60dialog .fine{font-size:12px;margin-top:14px;color:#97adc3}
+#nx60dialog.tight{width:min(454px,94vw);text-align:center;background:radial-gradient(ellipse 90% 65% at 50% 0%,#103d56,transparent),#0a1828}
+#nx60dialog.tight .tag{justify-content:center}
+#nx60dialog.tight .glyph{height:70px;width:70px;background:#0f3448;box-shadow:0 0 28px #00d6ff20;border:1px solid #1c5670;margin:5px auto 20px;border-radius:22px}
+#nx60dialog.tight .glyph svg{width:36px;height:36px}
+#nx60dialog.tight h2{margin:14px 0}
+#nx60dialog.tight p{max-width:374px;margin:auto}
+#nx60dialog.tight .choices{margin:24px 0 10px}
+#nx60dialog.give .glyph{background:#422439;color:#ff9cac;border-color:#663c51}
+#nx60dialog.give .choices button:nth-child(2){background:#1b4b9b;color:#fff;border-color:#2260c9}
+#nx60dialog .err{color:#ffc382;margin-top:10px}
+#nx60dialog .unsub{font-size:12px;color:#90a8bc;margin-top:14px;text-decoration:underline;text-underline-offset:3px}
+#nx60-side{margin:12px 3px 16px;color:#b3c6da}
+#nx60-side strong{display:block;font-size:12px;text-align:center;margin-bottom:7px}
+#nx60-side .choices{gap:6px}
+#nx60-side button{font-size:12px;letter-spacing:.1px;padding:7px 2px;min-height:34px;display:flex;justify-content:center;align-items:center;gap:5px;color:#cfe2f7;background:#0c2034;border:1px solid #213b56}
+#nx60-side button span{color:#ff879b;font-size:14px}
+#nx60-side button:nth-child(2) span{font-weight:900;font-style:italic;color:#5da6ff}
+#nx60-side button:disabled{opacity:.4;cursor:default}
+#nx60-side .news60{background:none;border:none;width:100%;color:#7bd3e1;font-weight:500;margin:0 auto 5px}
+@media(max-height:650px){#nx60dialog{padding:22px}#nx60dialog .row60{margin:11px 0}#nx60dialog .prompt{margin-top:12px;padding-top:13px}#nx60dialog h2{font-size:24px;margin-bottom:11px}#nx60-side{margin-block:4px}}
+
+#nx60dialog .all60 summary{color:#60ddf3;cursor:pointer;font-size:13px;font-weight:600}
+#nx60dialog .all60 p{font-size:13px;line-height:1.5;margin-top:8px}

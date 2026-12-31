@@ -1,0 +1,37 @@
+# NEXUS 0.60.0 · Licencia de consulta y auditoría
+
+Copyright © 2026, titular de los derechos de NEXUS. Todos los derechos reservados, salvo los permisos expresos que se indican a continuación.
+
+## 1. Alcance
+
+Estas condiciones se refieren únicamente al código original de NEXUS sobre el que el titular tenga derechos suficientes. Las bibliotecas, los datos y los programas de terceros mantienen sus licencias. Este texto no limita derechos concedidos por ellas ni derechos que no puedan excluirse por ley.
+
+## 2. Consulta permitida
+
+El titular autoriza a las personas a las que facilite acceso a leer e inspeccionar el código con fines de evaluación, transparencia y auditoría estática. Pueden comunicar sus conclusiones, informar de errores y proponer mejoras con sus propias palabras. Se permiten las copias técnicas imprescindibles para la visualización autorizada.
+
+## 3. Derechos reservados
+
+Salvo autorización escrita previa del titular, ley aplicable o derechos concedidos por la plataforma de publicación, este permiso no autoriza a modificar, adaptar, compilar, ejecutar desde el código fuente, redistribuir, sublicenciar, publicar copias, crear versiones derivadas, vender, alquilar o incluir el código original de NEXUS en otros productos o servicios, sean gratuitos o de pago. Cambiar el nombre del proyecto no otorga estos permisos.
+
+## 4. Plataformas y versiones oficiales
+
+Si el titular publica el código en una plataforma que concede permisos de visualización o copia, prevalecen los permisos que deba otorgar al usarla. En particular, un repositorio público de GitHub permite realizar forks dentro del servicio. Si se desea limitar este acceso, el titular debe usar un canal privado y acordar los términos antes de facilitar el código. La licencia de los ejecutables oficiales se establece por separado.
+
+## 5. Atribución y garantías
+
+Conservar los avisos de autoría que acompañen al código. La consulta no concede autorización para utilizar las marcas o presentar productos ajenos como oficiales. El código se facilita para inspección sin garantías en la medida permitida por la ley.
+
+---
+
+# NEXUS 0.60.0 · Source inspection terms
+
+Copyright © 2026, NEXUS rights holder. All rights reserved except as expressly permitted.
+
+These terms apply only to original NEXUS code the rights holder is entitled to license. Other software, libraries and data retain their own licenses. Mandatory rights under applicable law remain unaffected.
+
+These terms permit authorized recipients to view and inspect the code for evaluation, transparency and static auditing. They may communicate findings, report bugs and propose improvements in their own words. Technical copies essential for authorized viewing are allowed.
+
+Except as permitted by law, platform terms or prior written authorization, recipients have no permission to modify, adapt, compile, run from source, redistribute, sublicense, republish, create derivatives, sell, rent or incorporate original NEXUS code in other commercial or free products or services. Renaming the project grants no rights. Retain copyright notices. No trademark rights or right to present unofficial products as official are granted.
+
+Public GitHub repositories permit forks within the service. Use a private channel with agreed terms for more restrictive access. Official executables have their own terms. Code is provided for inspection without warranty to the extent permitted by law.
